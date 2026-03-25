@@ -1,0 +1,1322 @@
+Windows PowerShell
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+Install the latest PowerShell for new features and improvements! https://aka.ms/PSWindows
+
+Loading personal and system profiles took 705ms.
+PS E:\Driver\Full_System> poetry run python -m src.main
+python-dotenv could not parse statement starting at line 15
+python-dotenv could not parse statement starting at line 15
+Database initialized at: E:\Driver\Full_System\data\agent_system.db
+2026-02-26 15:14:45,769 - __main__ - INFO - Starting Full_System system...
+2026-02-26 15:14:45,769 - __main__ - INFO - Database URL: sqlite:///E:\Driver\Full_System\data\agent_system.db
+Database initialized at: E:\Driver\Full_System\data\agent_system.db
+2026-02-26 15:14:45,770 - __main__ - INFO - Database initialized
+2026-02-26 15:14:45,805 - __main__ - INFO - Product Upload workflow created
+2026-02-26 15:14:45,806 - __main__ - INFO - Starting workflow execution...
+2026-02-26 15:15:01,753 - httpx - INFO - HTTP Request: POST https://api.moonshot.cn/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-26 15:15:01,789 - __main__ - INFO - Workflow completed successfully!
+2026-02-26 15:15:01,789 - __main__ - INFO - Final status: completed
+2026-02-26 15:15:01,789 - __main__ - INFO - Final step: 3
+2026-02-26 15:15:01,789 - __main__ - INFO - Generated listing preview: 🎧 Cut the cord, not the clarity. WBH-001 Wireless Bluetooth Headphones deliver concert-level sound w...
+PS E:\Driver\Full_System> poetry run pytest -v --tb=short
+================== test session starts ==================
+platform win32 -- Python 3.11.0, pytest-7.4.4, pluggy-1.6.0 -- C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: E:\Driver\Full_System
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.12.0, langsmith-0.4.58, asyncio-0.23.8
+asyncio: mode=Mode.AUTO
+collected 322 items
+
+tests/test_agents.py::test_validate_product_data_success PASSED [  0%]
+tests/test_agents.py::test_validate_product_data_failure PASSED [  0%]
+tests/test_agents.py::test_confirm_upload PASSED   [  0%]
+tests/test_automata.py::TestEventSequence::test_init PASSED [  1%]
+tests/test_automata.py::TestEventSequence::test_get_input_sequence PASSED [  1%]
+tests/test_automata.py::TestEventSequence::test_get_output_sequence FAILED [  1%]
+tests/test_automata.py::TestAgentBehaviorSUL::test_init PASSED [  2%]
+tests/test_automata.py::TestAgentBehaviorSUL::test_pre_post PASSED [  2%]
+tests/test_automata.py::TestAgentBehaviorSUL::test_step PASSED [  2%]
+tests/test_automata.py::TestAgentBehaviorSUL::test_query PASSED [  3%]
+tests/test_automata.py::TestAgentBehaviorSUL::test_get_alphabet PASSED [  3%]
+tests/test_automata.py::TestCreateSULFromEvents::test_create_sul PASSED [  3%]
+tests/test_automata.py::TestCreateSULFromEvents::test_create_sul_with_agent_filter PASSED [  4%]
+tests/test_automata.py::TestCreateSULFromEvents::test_extract_alphabet PASSED [  4%]
+tests/test_automata.py::TestLearningResult::test_to_dict PASSED [  4%]
+tests/test_automata.py::TestAutomataLearner::test_init PASSED [  4%]
+tests/test_automata.py::TestAutomataLearner::test_learn_insufficient_events PASSED [  5%]
+tests/test_automata.py::TestAutomataLearner::test_learn_with_sample_events PASSED [  5%]
+tests/test_automata.py::TestAutomataLearner::test_predict_next_output PASSED [  5%]
+tests/test_automata.py::TestAutomataLearner::test_get_model PASSED [  6%]
+tests/test_automata.py::TestSimpleAutomaton::test_init PASSED [  6%]
+tests/test_automata.py::TestSimpleAutomaton::test_reset PASSED [  6%]
+tests/test_automata.py::TestSimpleAutomaton::test_step PASSED [  7%]
+tests/test_automata.py::TestSimpleAutomaton::test_predict PASSED [  7%]
+tests/test_automata.py::TestSimpleAutomaton::test_execute_sequence PASSED [  7%]
+tests/test_automata.py::TestLearnAgentBehavior::test_learn_agent_behavior PASSED [  8%]
+tests/test_automata.py::TestPrediction::test_to_dict PASSED [  8%]
+tests/test_automata.py::TestBehaviorPredictor::test_init PASSED [  8%]
+tests/test_automata.py::TestBehaviorPredictor::test_train PASSED [  9%]
+tests/test_automata.py::TestBehaviorPredictor::test_predict_next_action PASSED [  9%]
+tests/test_automata.py::TestBehaviorPredictor::test_predict_without_training PASSED [  9%]
+tests/test_automata.py::TestBehaviorPredictor::test_predict_state_for_reconstruction PASSED [  9%]
+tests/test_automata.py::TestBehaviorPredictor::test_confidence_calibration PASSED [ 10%]
+tests/test_automata.py::TestBehaviorPredictor::test_generalization_vs_memorization PASSED [ 10%]
+tests/test_automata.py::TestGeneratedEvent::test_to_dict PASSED [ 10%]
+tests/test_automata.py::TestSyntheticEventGenerator::test_init PASSED [ 11%]
+tests/test_automata.py::TestSyntheticEventGenerator::test_generate_workflow_events PASSED [ 11%]
+tests/test_automata.py::TestSyntheticEventGenerator::test_generate_handoff_events PASSED [ 11%]
+tests/test_automata.py::TestSyntheticEventGenerator::test_generate_context_request_events PASSED [ 12%]
+tests/test_automata.py::TestSyntheticEventGenerator::test_generate_training_dataset PASSED [ 12%]
+tests/test_automata.py::TestSyntheticEventGenerator::test_generate_with_failures PASSED [ 12%]
+tests/test_automata.py::TestGenerateTrainingEvents::test_generate_default PASSED [ 13%]
+tests/test_automata.py::TestGenerateTrainingEvents::test_generate_with_seed PASSED [ 13%]
+tests/test_automata.py::TestGenerateTrainingEvents::test_generate_different_workflow_types PASSED [ 13%]
+tests/test_automata.py::TestGenerateTrainingEvents::test_generate_novel_sequences PASSED [ 13%]
+tests/test_chaos.py::TestChaosExceptions::test_base_exception PASSED [ 14%]
+tests/test_chaos.py::TestChaosExceptions::test_crash_exception PASSED [ 14%]
+tests/test_chaos.py::TestChaosExceptions::test_timeout_exception PASSED [ 14%]
+tests/test_chaos.py::TestChaosExceptions::test_corruption_exception PASSED [ 15%]
+tests/test_chaos.py::TestChaosExceptions::test_hallucination_exception PASSED [ 15%]
+tests/test_chaos.py::TestChaosConfig::test_default_config PASSED [ 15%]
+tests/test_chaos.py::TestChaosConfig::test_probability_clamping PASSED [ 16%]
+tests/test_chaos.py::TestChaosConfig::test_enable_disable_chaos PASSED [ 16%]
+tests/test_chaos.py::TestFaultDecorators::test_crash_decorator_disabled PASSED [ 16%]
+tests/test_chaos.py::TestFaultDecorators::test_crash_decorator_enabled PASSED [ 17%]
+tests/test_chaos.py::TestFaultDecorators::test_delay_decorator_disabled PASSED [ 17%]
+tests/test_chaos.py::TestFaultDecorators::test_delay_decorator_enabled PASSED [ 17%]
+tests/test_chaos.py::TestFaultDecorators::test_timeout_decorator_raises PASSED [ 18%]
+tests/test_chaos.py::TestFaultDecorators::test_hallucination_decorator_raises PASSED [ 18%]
+tests/test_chaos.py::TestFaultDecorators::test_hallucination_decorator_returns_fake PASSED [ 18%]
+tests/test_chaos.py::TestFaultDecorators::test_corruption_decorator_corrupts_data PASSED [ 18%]
+tests/test_chaos.py::TestFaultDecorators::test_with_chaos_convenience_decorator PASSED [ 19%]
+tests/test_chaos.py::TestChaosScenarios::test_list_scenarios PASSED [ 19%]
+tests/test_chaos.py::TestChaosScenarios::test_get_scenario PASSED [ 19%]
+tests/test_chaos.py::TestChaosScenarios::test_get_unknown_scenario PASSED [ 20%]
+tests/test_chaos.py::TestChaosScenarios::test_scenario_result_to_dict PASSED [ 20%]
+tests/test_chaos.py::TestChaosScenarios::test_handoff_corruption_scenario PASSED [ 20%]
+tests/test_chaos.py::TestChaosScenarios::test_delayed_recovery_scenario PASSED [ 21%]
+tests/test_chaos.py::TestChaosRunner::test_runner_config_defaults PASSED [ 21%]
+tests/test_chaos.py::TestChaosRunner::test_runner_summary_calculations PASSED [ 21%]
+tests/test_chaos.py::TestChaosRunner::test_runner_run_simple_scenario PASSED [ 22%]
+tests/test_chaos.py::TestChaosRunner::test_runner_summary_by_scenario PASSED [ 22%]
+tests/test_chaos.py::TestResilienceMetrics::test_record_failure PASSED [ 22%]
+tests/test_chaos.py::TestResilienceMetrics::test_record_recovery PASSED [ 22%]
+tests/test_chaos.py::TestResilienceMetrics::test_measure_recovery_context_manager PASSED [ 23%]
+tests/test_chaos.py::TestResilienceMetrics::test_summary_calculations PASSED [ 23%]
+tests/test_chaos.py::TestResilienceMetrics::test_percentile_calculation PASSED [ 23%]
+tests/test_chaos.py::TestMetricsExporter::test_export_summary_json PASSED [ 24%]
+tests/test_chaos.py::TestMetricsExporter::test_export_events_csv PASSED [ 24%]
+tests/test_chaos.py::TestMetricsExporter::test_export_all PASSED [ 24%]
+tests/test_chaos.py::TestMetricsExporter::test_quick_export PASSED [ 25%]
+tests/test_chaos.py::TestChaosIntegration::test_full_chaos_workflow PASSED [ 25%]
+tests/test_experiments.py::TestScenarioLoader::test_load_vendor_onboarding PASSED [ 25%]
+tests/test_experiments.py::TestScenarioLoader::test_load_product_launch PASSED [ 26%]
+tests/test_experiments.py::TestScenarioLoader::test_load_customer_feedback PASSED [ 26%]
+tests/test_experiments.py::TestScenarioLoader::test_load_inventory_crisis PASSED [ 26%]
+tests/test_experiments.py::TestScenarioLoader::test_load_all_scenarios PASSED [ 27%]
+tests/test_experiments.py::TestScenarioLoader::test_scenario_step_structure PASSED [ 27%]
+tests/test_experiments.py::TestScenarioLoader::test_scenario_get_initial_state PASSED [ 27%]
+tests/test_experiments.py::TestScenarioLoader::test_scenario_agent_ids PASSED [ 27%]
+tests/test_experiments.py::TestScenarioLoader::test_scenario_not_found PASSED [ 28%]
+tests/test_experiments.py::TestExperimentConditions::test_baseline_condition PASSED [ 28%]
+tests/test_experiments.py::TestExperimentConditions::test_reconstruction_condition PASSED [ 28%]
+tests/test_experiments.py::TestExperimentConditions::test_full_system_condition PASSED [ 29%]
+tests/test_experiments.py::TestExperimentConditions::test_get_condition PASSED [ 29%]
+tests/test_experiments.py::TestExperimentConditions::test_get_condition_invalid PASSED [ 29%]
+tests/test_experiments.py::TestExperimentConditions::test_list_conditions PASSED [ 30%]
+tests/test_experiments.py::TestExperimentConditions::test_condition_to_dict PASSED [ 30%]
+tests/test_experiments.py::TestComparisonBaselineConditions::test_simple_retry_condition PASSED [ 30%]
+tests/test_experiments.py::TestComparisonBaselineConditions::test_checkpoint_only_condition PASSED [ 31%]
+tests/test_experiments.py::TestComparisonBaselineConditions::test_automata_only_condition PASSED [ 31%]
+tests/test_experiments.py::TestComparisonBaselineConditions::test_llm_only_condition PASSED [ 31%]
+tests/test_experiments.py::TestComparisonBaselineConditions::test_get_comparison_conditions PASSED [ 31%]
+tests/test_experiments.py::TestComparisonBaselineConditions::test_comparison_conditions_in_list PASSED [ 32%]
+tests/test_experiments.py::TestComparisonBaselineConditions::test_comparison_condition_to_dict PASSED [ 32%]
+tests/test_experiments.py::TestComparisonRecoveryStrategies::test_simple_retry_recovery PASSED [ 32%]
+tests/test_experiments.py::TestComparisonRecoveryStrategies::test_checkpoint_only_recovery PASSED [ 33%]
+tests/test_experiments.py::TestComparisonRecoveryStrategies::test_automata_only_recovery PASSED [ 33%]
+tests/test_experiments.py::TestComparisonRecoveryStrategies::test_llm_only_recovery PASSED [ 33%]
+tests/test_experiments.py::TestComparisonRecoveryStrategies::test_recovery_rate_ordering PASSED [ 34%]
+tests/test_experiments.py::TestPhaseBConditions::test_exponential_backoff_condition PASSED [ 34%]
+tests/test_experiments.py::TestPhaseBConditions::test_circuit_breaker_condition PASSED [ 34%]
+tests/test_experiments.py::TestPhaseBConditions::test_circuit_breaker_state_transitions PASSED [ 35%]
+tests/test_experiments.py::TestPhaseBConditions::test_semantic_only_condition PASSED [ 35%]
+tests/test_experiments.py::TestPhaseBConditions::test_new_conditions_in_registry PASSED [ 35%]
+tests/test_experiments.py::TestPhaseBConditions::test_condition_to_dict_new_conditions PASSED [ 36%]
+tests/test_experiments.py::TestExperimentRunner::test_run_single_experiment PASSED [ 36%]
+tests/test_experiments.py::TestExperimentRunner::test_run_batch_experiments PASSED [ 36%]
+tests/test_experiments.py::TestExperimentRunner::test_run_with_failure_injection PASSED [ 36%]
+tests/test_experiments.py::TestExperimentRunner::test_recovery_with_reconstruction PASSED [ 37%]
+tests/test_experiments.py::TestExperimentRunner::test_recovery_with_full_system PASSED [ 37%]
+tests/test_experiments.py::TestExperimentRunner::test_experiment_result_structure PASSED [ 37%]
+tests/test_experiments.py::TestExperimentRunner::test_result_to_dict PASSED [ 38%]
+tests/test_experiments.py::TestExperimentRunner::test_run_all_scenarios FAILED [ 38%]
+tests/test_experiments.py::TestExperimentRunner::test_get_metrics PASSED [ 38%]
+tests/test_experiments.py::TestMetricsCollector::test_record_result PASSED [ 39%]
+tests/test_experiments.py::TestMetricsCollector::test_aggregate_mttr PASSED [ 39%]
+tests/test_experiments.py::TestMetricsCollector::test_metrics_by_condition PASSED [ 39%]
+tests/test_experiments.py::TestMetricsCollector::test_success_rate_calculation PASSED [ 40%]
+tests/test_experiments.py::TestExperimentExport::test_export_csv PASSED [ 40%]
+tests/test_experiments.py::TestExperimentExport::test_export_json PASSED [ 40%]
+tests/test_experiments.py::TestExperimentExport::test_export_comparison PASSED [ 40%]
+tests/test_experiments.py::TestExperimentExport::test_export_pandas PASSED [ 41%]
+tests/test_experiments.py::TestSemanticMetrics::test_scenario_has_term_conflicts PASSED [ 41%]
+tests/test_experiments.py::TestSemanticMetrics::test_term_conflict_structure PASSED [ 41%]
+tests/test_experiments.py::TestSemanticMetrics::test_experiment_result_has_semantic_fields PASSED [ 42%]
+tests/test_experiments.py::TestSemanticMetrics::test_step_result_has_semantic_fields PASSED [ 42%]
+tests/test_experiments.py::TestSemanticMetrics::test_runner_tracks_semantic_conflicts PASSED [ 42%]
+tests/test_experiments.py::TestSemanticMetrics::test_semantic_resolution_rate_by_condition PASSED [ 43%]
+tests/test_experiments.py::TestSemanticMetrics::test_collector_aggregates_semantic_metrics PASSED [ 43%]
+tests/test_experiments.py::TestSemanticMetrics::test_metrics_by_condition_includes_semantic PASSED [ 43%]
+tests/test_experiments.py::TestSemanticMetrics::test_experiment_metrics_to_dict_includes_semantic PASSED [ 44%]
+tests/test_experiments.py::TestSemanticMetrics::test_result_to_dict_includes_semantic PASSED [ 44%]
+tests/test_experiments.py::TestRealReconstruction::test_recovery_result_dataclass PASSED [ 44%]
+tests/test_experiments.py::TestRealReconstruction::test_ground_truth_capture PASSED [ 45%]
+tests/test_experiments.py::TestRealReconstruction::test_reconstruction_accuracy_calculation PASSED [ 45%]
+tests/test_experiments.py::TestRealReconstruction::test_reconstruction_accuracy_nested_dict PASSED [ 45%]
+tests/test_experiments.py::TestRealReconstruction::test_reconstruction_accuracy_numeric_tolerance PASSED [ 45%]
+tests/test_experiments.py::TestRealReconstruction::test_rng_independence PASSED [ 46%]
+tests/test_experiments.py::TestRealReconstruction::test_rng_stream_separation PASSED [ 46%]
+tests/test_experiments.py::TestRealReconstruction::test_step_result_includes_ground_truth_fields PASSED [ 46%]
+tests/test_experiments.py::TestRealReconstruction::test_experiment_result_includes_accuracy_fields PASSED [ 47%]
+tests/test_experiments.py::TestRealReconstruction::test_runner_tracks_reconstruction_accuracy PASSED [ 47%]
+tests/test_experiments.py::TestRealReconstruction::test_simulated_reconstruction_generates_state PASSED [ 47%]
+tests/test_experiments.py::TestRealReconstruction::test_metrics_collector_tracks_reconstruction_accuracy PASSED [ 48%]
+tests/test_experiments.py::TestRealReconstruction::test_execute_real_recovery_returns_result PASSED [ 48%]
+tests/test_experiments.py::TestAblationMetrics::test_ablation_metrics_calculation PASSED [ 48%]
+tests/test_experiments.py::TestAblationMetrics::test_ablation_metrics_to_dict PASSED [ 49%]
+tests/test_experiments.py::TestAblationMetrics::test_ablation_metrics_missing_conditions PASSED [ 49%]
+tests/test_experiments.py::TestAblationMetrics::test_full_no_semantic_condition PASSED [ 49%]
+tests/test_experiments.py::TestAblationMetrics::test_full_no_semantic_in_registry PASSED [ 50%]
+tests/test_experiments.py::TestAblationMetrics::test_ablation_condition_comparison PASSED [ 50%]
+tests/test_experiments.py::TestIntegration::test_full_experiment_workflow PASSED [ 50%]
+tests/test_experiments.py::TestIntegration::test_experiment_reproducibility PASSED [ 50%]
+tests/test_experiments.py::TestCascadeFailures::test_cascade_config_creation PASSED [ 51%]
+tests/test_experiments.py::TestCascadeFailures::test_cascade_config_from_dict PASSED [ 51%]
+tests/test_experiments.py::TestCascadeFailures::test_cascade_config_to_dict PASSED [ 51%]
+tests/test_experiments.py::TestCascadeFailures::test_failure_injection_config_with_cascade PASSED [ 52%]
+tests/test_experiments.py::TestCascadeFailures::test_failure_injection_config_without_cascade PASSED [ 52%]
+tests/test_experiments.py::TestCascadeFailures::test_load_cascade_failure_scenario PASSED [ 52%]
+tests/test_experiments.py::TestCascadeFailures::test_experiment_result_cascade_fields PASSED [ 53%]
+tests/test_experiments.py::TestCascadeFailures::test_experiment_result_to_dict_includes_cascade PASSED [ 53%]
+tests/test_experiments.py::TestCascadeFailures::test_runner_cascade_failure_method PASSED [ 53%]
+tests/test_experiments.py::TestCascadeFailures::test_runner_get_cascade_failure_type PASSED [ 54%]
+tests/test_experiments.py::TestCascadeFailures::test_run_cascade_scenario PASSED [ 54%]
+tests/test_hybrid.py::TestHybridReconstructionResult::test_to_dict PASSED [ 54%]
+tests/test_hybrid.py::TestHybridReconstructor::test_init_defaults PASSED [ 54%]
+tests/test_hybrid.py::TestHybridReconstructor::test_init_custom PASSED [ 55%]
+tests/test_hybrid.py::TestHybridReconstructor::test_train_automata PASSED [ 55%]
+tests/test_hybrid.py::TestHybridReconstructor::test_reconstruct_fresh_checkpoint PASSED [ 55%]
+tests/test_hybrid.py::TestHybridReconstructor::test_reconstruct_automata PASSED [ 56%]
+tests/test_hybrid.py::TestHybridReconstructor::test_reconstruct_fallback PASSED [ 56%]
+tests/test_hybrid.py::TestHybridReconstructor::test_reconstruct_sync PASSED [ 56%]
+tests/test_hybrid.py::TestHybridReconstructor::test_is_checkpoint_fresh PASSED [ 57%]
+tests/test_hybrid.py::TestHybridReconstructor::test_fallback_reconstruction PASSED [ 57%]
+tests/test_hybrid.py::TestHybridReconstructor::test_fallback_without_checkpoint PASSED [ 57%]
+tests/test_hybrid.py::TestAutomataReconstructor::test_init PASSED [ 58%]
+tests/test_hybrid.py::TestAutomataReconstructor::test_train PASSED [ 58%]
+tests/test_hybrid.py::TestAutomataReconstructor::test_reconstruct_without_training PASSED [ 58%]
+tests/test_hybrid.py::TestAutomataReconstructor::test_reconstruct_with_training PASSED [ 59%]
+tests/test_hybrid.py::TestAutomataReconstructor::test_model_accuracy PASSED [ 59%]
+tests/test_hybrid.py::TestReconstructWithAutomata::test_convenience_function PASSED [ 59%]
+tests/test_hybrid.py::TestHybridReconstructFunction::test_hybrid_reconstruct PASSED [ 59%]
+tests/test_hybrid.py::TestHybridReconstructFunction::test_hybrid_reconstruct_with_training PASSED [ 60%]
+tests/test_hybrid.py::TestStrategySelection::test_select_checkpoint_strategy PASSED [ 60%]
+tests/test_hybrid.py::TestStrategySelection::test_select_fallback_when_disabled PASSED [ 60%]
+tests/test_hybrid.py::TestStrategySelection::test_reconstruction_strategy_enum PASSED [ 61%]
+tests/test_llm_provider.py::TestLLMProvider::test_get_llm_uses_default_settings PASSED [ 61%]
+tests/test_llm_provider.py::TestLLMProvider::test_get_llm_with_model_override PASSED [ 61%]
+tests/test_llm_provider.py::TestLLMProvider::test_get_llm_with_temperature_override PASSED [ 62%]
+tests/test_llm_provider.py::TestLLMProvider::test_get_llm_with_additional_kwargs PASSED [ 62%]
+tests/test_llm_provider.py::TestLLMProvider::test_get_llm_with_params_uses_defaults PASSED [ 62%]
+tests/test_llm_provider.py::TestLLMProvider::test_get_llm_with_params_allows_full_override PASSED [ 63%]
+tests/test_llm_provider.py::TestLLMProvider::test_get_llm_base_url_for_non_openai PASSED [ 63%]
+tests/test_llm_provider.py::TestLLMProvider::test_get_llm_no_base_url_for_openai PASSED [ 63%]
+tests/test_marketing_agent.py::TestMarketingAgent::test_generate_marketing_copy_constructs_prompt PASSED [ 63%]
+tests/test_marketing_agent.py::TestMarketingAgent::test_generate_marketing_copy_handles_missing_fields PASSED [ 64%]
+tests/test_marketing_agent.py::TestMarketingAgent::test_generate_marketing_copy_appends_to_messages PASSED [ 64%]
+tests/test_marketing_agent.py::TestMarketingAgent::test_schedule_campaign_creates_schedule_message PASSED [ 64%]
+tests/test_marketing_agent.py::TestMarketingAgent::test_schedule_campaign_handles_missing_fields PASSED [ 65%]
+tests/test_marketing_agent.py::TestMarketingAgent::test_schedule_campaign_appends_to_messages PASSED [ 65%]
+tests/test_marketing_agent.py::TestMarketingAgent::test_schedule_campaign_truncates_long_copy PASSED [ 65%]
+tests/test_peer_context.py::TestRequestContextMessage::test_create_request_context_message PASSED [ 66%]
+tests/test_peer_context.py::TestRequestContextMessage::test_request_context_payload_validation PASSED [ 66%]
+tests/test_peer_context.py::TestProvideContextMessage::test_create_provide_context_message PASSED [ 66%]
+tests/test_peer_context.py::TestProvideContextMessage::test_provide_context_payload_defaults PASSED [ 67%]
+tests/test_peer_context.py::TestKafkaConfig::test_default_config PASSED [ 67%]
+tests/test_peer_context.py::TestKafkaConfig::test_get_response_topic PASSED [ 67%]
+tests/test_peer_context.py::TestKafkaConfig::test_get_consumer_group PASSED [ 68%]
+tests/test_peer_context.py::TestContextRequestHandler::test_handler_initialization PASSED [ 68%]
+tests/test_peer_context.py::TestContextRequestHandler::test_data_contains_agent_ref_string PASSED [ 68%]
+tests/test_peer_context.py::TestContextRequestHandler::test_data_contains_agent_ref_dict PASSED [ 68%]
+tests/test_peer_context.py::TestContextRequestHandler::test_data_contains_agent_ref_nested PASSED [ 69%]
+tests/test_peer_context.py::TestContextRequestHandler::test_query_interactions_empty PASSED [ 69%]
+tests/test_peer_context.py::TestContextRequestHandler::test_get_memory_state_no_interactions PASSED [ 69%]
+tests/test_peer_context.py::TestKafkaMessageProducer::test_producer_mock_mode FAILED [ 70%]
+tests/test_peer_context.py::TestKafkaMessageProducer::test_publish_context_request FAILED [ 70%]
+tests/test_peer_context.py::TestKafkaMessageProducer::test_publish_context_response FAILED [ 70%]
+tests/test_peer_context.py::TestKafkaMessageConsumer::test_consumer_mock_mode FAILED [ 71%]
+tests/test_peer_context.py::TestKafkaMessageConsumer::test_register_handler PASSED [ 71%]
+tests/test_peer_context.py::TestKafkaMessageConsumer::test_collect_messages_mock FAILED [ 71%]
+tests/test_peer_context.py::TestAgentContextService::test_service_start_stop FAILED [ 72%]
+tests/test_peer_context.py::TestAgentContextService::test_service_context_manager FAILED [ 72%]
+tests/test_peer_context.py::TestPeerContextIntegration::test_reconstruction_with_peer_context_mock PASSED [ 72%]
+tests/test_peer_context.py::TestPeerContextIntegration::test_reconstruction_prompt_with_peer_context PASSED [ 72%]
+tests/test_peer_context.py::TestPeerContextIntegration::test_merge_state_with_peer_context PASSED [ 73%]
+tests/test_peer_context_integration.py::TestKafkaConnection::test_kafka_broker_connection SKIPPED [ 73%]
+tests/test_peer_context_integration.py::TestKafkaConnection::test_producer_can_send_message SKIPPED [ 73%]
+tests/test_peer_context_integration.py::TestPeerContextFlow::test_publish_context_request SKIPPED [ 74%]
+tests/test_peer_context_integration.py::TestPeerContextFlow::test_context_request_response_flow SKIPPED [ 74%]
+tests/test_peer_context_integration.py::TestAgentContextService::test_context_service_startup_shutdown SKIPPED [ 74%]
+tests/test_peer_context_integration.py::TestAgentContextService::test_context_service_as_context_manager SKIPPED [ 75%]
+tests/test_peer_context_integration.py::TestEndToEndReconstruction::test_reconstruction_queries_peers SKIPPED [ 75%]
+tests/test_peer_context_integration.py::TestPeerContextLatency::test_measure_context_retrieval_latency SKIPPED [ 75%]
+tests/test_peer_context_integration.py::TestKafkaSetup::test_create_topic SKIPPED [ 76%]
+tests/test_peer_context_integration.py::TestKafkaSetup::test_consumer_group_coordination SKIPPED [ 76%]
+tests/test_persistence.py::test_checkpoint_save_load PASSED [ 76%]
+tests/test_persistence.py::test_checkpoint_list PASSED [ 77%]
+tests/test_persistence.py::test_resume_from_checkpoint PASSED [ 77%]
+tests/test_protocol.py::test_message_validation_valid PASSED [ 77%]
+tests/test_protocol.py::test_message_validation_invalid_type PASSED [ 77%]
+tests/test_protocol.py::test_message_validation_missing_fields PASSED [ 78%]
+tests/test_protocol.py::test_message_structure_validation PASSED [ 78%]
+tests/test_protocol.py::test_safe_validate_message PASSED [ 78%]
+tests/test_protocol.py::test_create_task_assign_message PASSED [ 79%]
+tests/test_protocol.py::test_create_task_complete_message PASSED [ 79%]
+tests/test_protocol.py::test_extract_state_from_message PASSED [ 79%]
+tests/test_protocol.py::test_message_to_state_dict PASSED [ 80%]
+tests/test_protocol.py::test_protocol_handoff_in_workflow PASSED [ 80%]
+tests/test_protocol.py::test_backward_compatibility_direct_state PASSED [ 80%]
+tests/test_reconstruction.py::test_failure_detector_healthy_agent PASSED [ 81%]
+tests/test_reconstruction.py::test_failure_detector_timeout PASSED [ 81%]
+tests/test_reconstruction.py::test_reconstruction_basic PASSED [ 81%]
+tests/test_reconstruction.py::test_reconstruction_integration_failure_and_recovery PASSED [ 81%]
+tests/test_reconstruction.py::test_reconstruction_late_step_failure PASSED [ 82%]
+tests/test_semantic.py::TestSemanticEmbedder::test_init PASSED [ 82%]
+tests/test_semantic.py::TestSemanticEmbedder::test_embed_single PASSED [ 82%]
+tests/test_semantic.py::TestSemanticEmbedder::test_embed_batch PASSED [ 83%]
+tests/test_semantic.py::TestSemanticEmbedder::test_caching PASSED [ 83%]
+tests/test_semantic.py::TestSemanticEmbedder::test_clear_cache PASSED [ 83%]
+tests/test_semantic.py::TestSemanticSimilarity::test_cosine_similarity_identical PASSED [ 84%]
+tests/test_semantic.py::TestSemanticSimilarity::test_cosine_similarity_orthogonal PASSED [ 84%]
+tests/test_semantic.py::TestSemanticSimilarity::test_cosine_similarity_zero_vector PASSED [ 84%]
+tests/test_semantic.py::TestSemanticSimilarity::test_alignment_result_to_dict PASSED [ 85%]
+tests/test_semantic.py::TestSemanticSimilarity::test_check_term_alignment_empty PASSED [ 85%]
+tests/test_semantic.py::TestSemanticSimilarity::test_similarity_checker_init PASSED [ 85%]
+tests/test_semantic.py::TestTermRegistry::test_init_with_defaults PASSED [ 86%]
+tests/test_semantic.py::TestTermRegistry::test_init_without_defaults PASSED [ 86%]
+tests/test_semantic.py::TestTermRegistry::test_register_term PASSED [ 86%]
+tests/test_semantic.py::TestTermRegistry::test_get_term PASSED [ 86%]
+tests/test_semantic.py::TestTermRegistry::test_get_nonexistent_term PASSED [ 87%]
+tests/test_semantic.py::TestTermRegistry::test_remove_term PASSED [ 87%]
+tests/test_semantic.py::TestTermRegistry::test_export_import_terms PASSED [ 87%]
+tests/test_semantic.py::TestTermRegistry::test_term_to_dict PASSED [ 88%]
+tests/test_semantic.py::TestExtractTerms::test_extract_explicit_terms PASSED [ 88%]
+tests/test_semantic.py::TestExtractTerms::test_extract_from_payload PASSED [ 88%]
+tests/test_semantic.py::TestHandshakeSession::test_session_init PASSED [ 89%]
+tests/test_semantic.py::TestHandshakeSession::test_create_init_message PASSED [ 89%]
+tests/test_semantic.py::TestHandshakeSession::test_handle_init_no_conflicts PASSED [ 89%]
+tests/test_semantic.py::TestHandshakeSession::test_handshake_result PASSED [ 90%]
+tests/test_semantic.py::TestHandshakeManager::test_create_session PASSED [ 90%]
+tests/test_semantic.py::TestHandshakeManager::test_get_session PASSED [ 90%]
+tests/test_semantic.py::TestTermNegotiator::test_init PASSED [ 90%]
+tests/test_semantic.py::TestTermNegotiator::test_identical_definitions PASSED [ 91%]
+tests/test_semantic.py::TestTermNegotiator::test_fallback_strategy_merge PASSED [ 91%]
+tests/test_semantic.py::TestTermNegotiator::test_fallback_strategy_first PASSED [ 91%]
+tests/test_semantic.py::TestTermNegotiator::test_negotiation_result_to_dict PASSED [ 92%]
+tests/test_semantic.py::TestRealSemanticNegotiationInExperiments::test_real_negotiation_uses_llm PASSED [ 92%]
+tests/test_semantic.py::TestRealSemanticNegotiationInExperiments::test_simulated_negotiation_without_real_reconstruction PASSED [ 92%]
+tests/test_semantic.py::TestRealSemanticNegotiationInExperiments::test_real_mttr_timing PASSED [ 93%]
+tests/test_shopify.py::TestShopifyClient::test_client_initialization PASSED [ 93%]
+tests/test_shopify.py::TestShopifyClient::test_client_headers PASSED [ 93%]
+tests/test_shopify.py::TestShopifyClient::test_get_shopify_client_singleton PASSED [ 94%]
+tests/test_shopify.py::TestRateLimiter::test_rate_limiter_allows_initial_requests PASSED [ 94%]
+tests/test_shopify.py::TestRateLimiter::test_rate_limiter_reset PASSED [ 94%]
+tests/test_shopify.py::TestShopifyAgentSteps::test_validate_and_create_missing_fields PASSED [ 95%]
+tests/test_shopify.py::TestShopifyAgentSteps::test_validate_and_create_success PASSED [ 95%]
+tests/test_shopify.py::TestShopifyAgentSteps::test_cleanup_with_product_id PASSED [ 95%]
+tests/test_shopify.py::TestShopifyAgentSteps::test_cleanup_without_product_id PASSED [ 95%]
+tests/test_shopify.py::TestAsyncChaosDecorators::test_async_inject_crash_triggers PASSED [ 96%]
+tests/test_shopify.py::TestAsyncChaosDecorators::test_async_inject_crash_disabled PASSED [ 96%]
+tests/test_shopify.py::TestNetworkChaos::test_network_delay_injection PASSED [ 96%]
+tests/test_shopify.py::TestNetworkChaos::test_network_conditioner PASSED [ 97%]
+tests/test_shopify.py::TestNetworkChaos::test_network_conditioner_disabled PASSED [ 97%]
+tests/test_shopify.py::TestShopifyWorkflow::test_create_workflow PASSED [ 97%]
+tests/test_shopify.py::TestShopifyWorkflow::test_create_simple_workflow PASSED [ 98%]
+tests/test_shopify.py::TestRealAPICondition::test_real_api_condition_config PASSED [ 98%]
+tests/test_shopify.py::TestRealAPICondition::test_real_api_condition_in_registry PASSED [ 98%]
+tests/test_shopify.py::TestRealShopifyAPI::test_health_check PASSED [ 99%]
+tests/test_shopify.py::TestRealShopifyAPI::test_create_and_delete_product FAILED [ 99%]
+tests/test_shopify.py::TestShopifyUtils::test_generate_test_product_data PASSED [ 99%]
+tests/test_shopify.py::TestShopifyUtils::test_cleanup_test_products_dry_run PASSED [100%]
+
+======================= FAILURES ========================
+______ TestEventSequence.test_get_output_sequence _______
+tests\test_automata.py:131: in test_get_output_sequence
+    assert "in_progress" in outputs
+E   AssertionError: assert 'in_progress' in ['validate_product_data', 'generate_listing', 'confirm_upload', 'TASK_COMPLETE', 'TERMINAL']
+______ TestExperimentRunner.test_run_all_scenarios ______
+tests\test_experiments.py:639: in test_run_all_scenarios
+    assert len(scenario_names) == 5
+E   AssertionError: assert 6 == 5
+E    +  where 6 = len({'Cascade Failure Test', 'Customer Feedback Loop', 'Inventory Crisis Response', 'Product Launch Campaign', 'Shopify Real API Validation', 'Vendor Onboarding'})
+___ TestKafkaMessageProducer.test_producer_mock_mode ____
+tests\test_peer_context.py:256: in test_producer_mock_mode
+    await producer.start()
+src\messaging\producer.py:48: in start
+    await self._producer.start()
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\aiokafka\producer\producer.py:305: in start
+    await self.client.bootstrap()
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\aiokafka\client.py:249: in bootstrap
+    raise KafkaConnectionError(
+E   aiokafka.errors.KafkaConnectionError: KafkaConnectionError: Unable to bootstrap from [('localhost', 9092, <AddressFamily.AF_UNSPEC: 0>)]
+------------------- Captured log call -------------------
+ERROR    aiokafka:client.py:224 Unable connect to "localhost:9092": [WinError 1225] The remote computer refused the network connection
+ERROR    src.messaging.producer:producer.py:56 Failed to start Kafka producer: KafkaConnectionError: Unable to bootstrap from [('localhost', 9092, <AddressFamily.AF_UNSPEC: 0>)]
+_ TestKafkaMessageProducer.test_publish_context_request _
+tests\test_peer_context.py:270: in test_publish_context_request
+    async with KafkaMessageProducer(kafka_config) as producer:
+src\messaging\producer.py:180: in __aenter__
+    await self.start()
+src\messaging\producer.py:48: in start
+    await self._producer.start()
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\aiokafka\producer\producer.py:305: in start
+    await self.client.bootstrap()
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\aiokafka\client.py:249: in bootstrap
+    raise KafkaConnectionError(
+E   aiokafka.errors.KafkaConnectionError: KafkaConnectionError: Unable to bootstrap from [('localhost', 9092, <AddressFamily.AF_UNSPEC: 0>)]
+------------------- Captured log call -------------------
+ERROR    aiokafka:client.py:224 Unable connect to "localhost:9092": [WinError 1225] The remote computer refused the network connection
+ERROR    src.messaging.producer:producer.py:56 Failed to start Kafka producer: KafkaConnectionError: Unable to bootstrap from [('localhost', 9092, <AddressFamily.AF_UNSPEC: 0>)]
+_ TestKafkaMessageProducer.test_publish_context_response _
+tests\test_peer_context.py:281: in test_publish_context_response
+    async with KafkaMessageProducer(kafka_config) as producer:
+src\messaging\producer.py:180: in __aenter__
+    await self.start()
+src\messaging\producer.py:48: in start
+    await self._producer.start()
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\aiokafka\producer\producer.py:305: in start
+    await self.client.bootstrap()
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\aiokafka\client.py:249: in bootstrap
+    raise KafkaConnectionError(
+E   aiokafka.errors.KafkaConnectionError: KafkaConnectionError: Unable to bootstrap from [('localhost', 9092, <AddressFamily.AF_UNSPEC: 0>)]
+------------------- Captured log call -------------------
+ERROR    aiokafka:client.py:224 Unable connect to "localhost:9092": [WinError 1225] The remote computer refused the network connection
+ERROR    src.messaging.producer:producer.py:56 Failed to start Kafka producer: KafkaConnectionError: Unable to bootstrap from [('localhost', 9092, <AddressFamily.AF_UNSPEC: 0>)]
+___ TestKafkaMessageConsumer.test_consumer_mock_mode ____
+tests\test_peer_context.py:308: in test_consumer_mock_mode
+    await consumer.start()
+src\messaging\consumer.py:73: in start
+    await self._consumer.start()
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\aiokafka\consumer\consumer.py:356: in start
+    await self._client.bootstrap()
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\aiokafka\client.py:249: in bootstrap
+    raise KafkaConnectionError(
+E   aiokafka.errors.KafkaConnectionError: KafkaConnectionError: Unable to bootstrap from [('localhost', 9092, <AddressFamily.AF_UNSPEC: 0>)]
+------------------- Captured log call -------------------
+ERROR    aiokafka:client.py:224 Unable connect to "localhost:9092": [WinError 1225] The remote computer refused the network connection
+ERROR    src.messaging.consumer:consumer.py:84 Failed to start Kafka consumer: KafkaConnectionError: Unable to bootstrap from [('localhost', 9092, <AddressFamily.AF_UNSPEC: 0>)]
+__ TestKafkaMessageConsumer.test_collect_messages_mock __
+tests\test_peer_context.py:338: in test_collect_messages_mock
+    async with KafkaMessageConsumer(
+src\messaging\consumer.py:311: in __aenter__
+    await self.start()
+src\messaging\consumer.py:73: in start
+    await self._consumer.start()
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\aiokafka\consumer\consumer.py:356: in start
+    await self._client.bootstrap()
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\aiokafka\client.py:249: in bootstrap
+    raise KafkaConnectionError(
+E   aiokafka.errors.KafkaConnectionError: KafkaConnectionError: Unable to bootstrap from [('localhost', 9092, <AddressFamily.AF_UNSPEC: 0>)]
+------------------- Captured log call -------------------
+ERROR    aiokafka:client.py:224 Unable connect to "localhost:9092": [WinError 1225] The remote computer refused the network connection
+ERROR    src.messaging.consumer:consumer.py:84 Failed to start Kafka consumer: KafkaConnectionError: Unable to bootstrap from [('localhost', 9092, <AddressFamily.AF_UNSPEC: 0>)]
+____ TestAgentContextService.test_service_start_stop ____
+tests\test_peer_context.py:362: in test_service_start_stop
+    await service.start()
+src\messaging\agent_context_service.py:55: in start
+    await self.producer.start()
+src\messaging\producer.py:48: in start
+    await self._producer.start()
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\aiokafka\producer\producer.py:305: in start
+    await self.client.bootstrap()
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\aiokafka\client.py:249: in bootstrap
+    raise KafkaConnectionError(
+E   aiokafka.errors.KafkaConnectionError: KafkaConnectionError: Unable to bootstrap from [('localhost', 9092, <AddressFamily.AF_UNSPEC: 0>)]
+------------------- Captured log call -------------------
+ERROR    aiokafka:client.py:224 Unable connect to "localhost:9092": [WinError 1225] The remote computer refused the network connection
+ERROR    src.messaging.producer:producer.py:56 Failed to start Kafka producer: KafkaConnectionError: Unable to bootstrap from [('localhost', 9092, <AddressFamily.AF_UNSPEC: 0>)]
+_ TestAgentContextService.test_service_context_manager __
+tests\test_peer_context.py:371: in test_service_context_manager
+    async with AgentContextService("agent-1", kafka_config) as service:
+src\messaging\agent_context_service.py:156: in __aenter__
+    await self.start()
+src\messaging\agent_context_service.py:55: in start
+    await self.producer.start()
+src\messaging\producer.py:48: in start
+    await self._producer.start()
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\aiokafka\producer\producer.py:305: in start
+    await self.client.bootstrap()
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\aiokafka\client.py:249: in bootstrap
+    raise KafkaConnectionError(
+E   aiokafka.errors.KafkaConnectionError: KafkaConnectionError: Unable to bootstrap from [('localhost', 9092, <AddressFamily.AF_UNSPEC: 0>)]
+------------------- Captured log call -------------------
+ERROR    aiokafka:client.py:224 Unable connect to "localhost:9092": [WinError 1225] The remote computer refused the network connection
+ERROR    src.messaging.producer:producer.py:56 Failed to start Kafka producer: KafkaConnectionError: Unable to bootstrap from [('localhost', 9092, <AddressFamily.AF_UNSPEC: 0>)]
+___ TestRealShopifyAPI.test_create_and_delete_product ___
+tests\test_shopify.py:441: in test_create_and_delete_product
+    product = await client.create_product(product_data)
+src\integrations\shopify\client.py:169: in create_product
+    response = await self._request(
+src\integrations\shopify\client.py:129: in _request
+    response = await client.request(
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\httpx\_client.py:1540: in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\httpx\_client.py:1629: in send
+    response = await self._send_handling_auth(
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\httpx\_client.py:1657: in _send_handling_auth
+    response = await self._send_handling_redirects(
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\httpx\_client.py:1694: in _send_handling_redirects
+    response = await self._send_single_request(request)
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\httpx\_client.py:1730: in _send_single_request
+    response = await transport.handle_async_request(request)
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\httpx\_transports\default.py:394: in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\httpcore\_async\connection_pool.py:256: in handle_async_request
+    raise exc from None
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\httpcore\_async\connection_pool.py:236: in handle_async_request
+    response = await connection.handle_async_request(
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\httpcore\_async\http_proxy.py:343: in handle_async_request
+    return await self._connection.handle_async_request(request)
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\httpcore\_async\http11.py:135: in handle_async_request
+    await self._response_closed()
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\httpcore\_async\http11.py:250: in _response_closed
+    await self.aclose()
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\httpcore\_async\http11.py:258: in aclose
+    await self._network_stream.aclose()
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\httpcore\_backends\anyio.py:53: in aclose
+    await self._stream.aclose()
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\anyio\streams\tls.py:241: in aclose
+    await self.transport_stream.aclose()
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\anyio\_backends\_asyncio.py:1352: in aclose
+    self._transport.close()
+C:\Program Files\Python311\Lib\asyncio\proactor_events.py:108: in close
+    self._loop.call_soon(self._call_connection_lost, None)
+C:\Program Files\Python311\Lib\asyncio\base_events.py:758: in call_soon
+    self._check_closed()
+C:\Program Files\Python311\Lib\asyncio\base_events.py:519: in _check_closed
+    raise RuntimeError('Event loop is closed')
+E   RuntimeError: Event loop is closed
+=================== warnings summary ====================
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\pydantic\_internal\_generate_schema.py:319
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\pydantic\_internal\_generate_schema.py:319
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\pydantic\_internal\_generate_schema.py:319
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\pydantic\_internal\_generate_schema.py:319
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\pydantic\_internal\_generate_schema.py:319
+  C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\pydantic\_internal\_generate_schema.py:319: PydanticDeprecatedSince20: `json_encoders` is deprecated. See https://docs.pydantic.dev/2.12/concepts/serialization/#custom-serializers for alternatives. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+    warnings.warn(
+
+tests\test_peer_context_integration.py:43
+  E:\Driver\Full_System\tests\test_peer_context_integration.py:43: PytestUnknownMarkWarning: Unknown pytest.mark.integration - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    pytest.mark.integration,
+
+tests/test_hybrid.py::TestHybridReconstructor::test_reconstruct_sync
+  E:\Driver\Full_System\src\reconstruction\hybrid.py:481: DeprecationWarning: There is no current event loop
+    loop = asyncio.get_event_loop()
+
+tests/test_semantic.py::TestTermNegotiator::test_identical_definitions
+  E:\Driver\Full_System\src\semantic\negotiator.py:247: DeprecationWarning: There is no current event loop
+    loop = asyncio.get_event_loop()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================ short test summary info ================
+FAILED tests/test_automata.py::TestEventSequence::test_get_output_sequence - AssertionError: assert 'in_progress' in ['validate_pr...
+FAILED tests/test_experiments.py::TestExperimentRunner::test_run_all_scenarios - AssertionError: assert 6 == 5
+FAILED tests/test_peer_context.py::TestKafkaMessageProducer::test_producer_mock_mode - aiokafka.errors.KafkaConnectionError: KafkaConnection...
+FAILED tests/test_peer_context.py::TestKafkaMessageProducer::test_publish_context_request - aiokafka.errors.KafkaConnectionError: KafkaConnection...
+FAILED tests/test_peer_context.py::TestKafkaMessageProducer::test_publish_context_response - aiokafka.errors.KafkaConnectionError: KafkaConnection...
+FAILED tests/test_peer_context.py::TestKafkaMessageConsumer::test_consumer_mock_mode - aiokafka.errors.KafkaConnectionError: KafkaConnection...
+FAILED tests/test_peer_context.py::TestKafkaMessageConsumer::test_collect_messages_mock - aiokafka.errors.KafkaConnectionError: KafkaConnection...
+FAILED tests/test_peer_context.py::TestAgentContextService::test_service_start_stop - aiokafka.errors.KafkaConnectionError: KafkaConnection...
+FAILED tests/test_peer_context.py::TestAgentContextService::test_service_context_manager - aiokafka.errors.KafkaConnectionError: KafkaConnection...
+FAILED tests/test_shopify.py::TestRealShopifyAPI::test_create_and_delete_product - RuntimeError: Event loop is closed
+= 10 failed, 302 passed, 10 skipped, 8 warnings in 249.37s (0:04:09) =
+PS E:\Driver\Full_System> poetry run pytest tests/test_reconstruction.py -v
+================== test session starts ==================
+platform win32 -- Python 3.11.0, pytest-7.4.4, pluggy-1.6.0 -- C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: E:\Driver\Full_System
+configfile: pyproject.toml
+plugins: anyio-4.12.0, langsmith-0.4.58, asyncio-0.23.8
+asyncio: mode=Mode.AUTO
+collected 5 items
+
+tests/test_reconstruction.py::test_failure_detector_healthy_agent PASSED [ 20%]
+tests/test_reconstruction.py::test_failure_detector_timeout PASSED [ 40%]
+tests/test_reconstruction.py::test_reconstruction_basic PASSED [ 60%]
+tests/test_reconstruction.py::test_reconstruction_integration_failure_and_recovery PASSED [ 80%]
+tests/test_reconstruction.py::test_reconstruction_late_step_failure PASSED [100%]
+
+=================== warnings summary ====================
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\pydantic\_internal\_generate_schema.py:319
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\pydantic\_internal\_generate_schema.py:319
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\pydantic\_internal\_generate_schema.py:319
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\pydantic\_internal\_generate_schema.py:319
+C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\pydantic\_internal\_generate_schema.py:319
+  C:\Users\anonymous\AppData\Local\pypoetry\Cache\virtualenvs\anonymous-htZyYLQx-py3.11\Lib\site-packages\pydantic\_internal\_generate_schema.py:319: PydanticDeprecatedSince20: `json_encoders` is deprecated. See https://docs.pydantic.dev/2.12/concepts/serialization/#custom-serializers for alternatives. Deprecated in Pydantic V2.0 to be removed in V3.0. See Pydantic V2 Migration Guide at https://errors.pydantic.dev/2.12/migration/
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+============ 5 passed, 5 warnings in 21.11s =============
+PS E:\Driver\Full_System> poetry run python scripts/run_automata_learning.py --events 5000
+======================================================================
+L* AUTOMATA LEARNING - Full_System Agent Behavior Analysis
+======================================================================
+
+1. GENERATING EVENTS (Out-of-Distribution Testing)
+----------------------------------------
+   Generating TRAINING events (product workflows)...
+2026-02-26 17:42:32,491 - src.automata.event_generator - INFO - Generated 5229 events from 1000 product workflows
+2026-02-26 17:42:32,491 - src.automata.event_generator - INFO - Generated 999 handoff events
+2026-02-26 17:42:32,497 - src.automata.event_generator - INFO - Generated 750 context request events
+   Generating TEST events (marketing workflows - OOD)...
+2026-02-26 17:42:32,502 - src.automata.event_generator - INFO - Generated 1319 events from 250 marketing workflows
+   Generating IN-DISTRIBUTION test events (product workflows)...
+2026-02-26 17:42:32,506 - src.automata.event_generator - INFO - Generated 1312 events from 250 product workflows
+   Generating NOVEL sequences (generalization test)...
+2026-02-26 17:42:32,506 - src.automata.event_generator - INFO - Generated 15 events from 5 novel valid_partial sequences
+2026-02-26 17:42:32,506 - src.automata.event_generator - INFO - Generated 25 events from 5 novel valid_reordered sequences
+2026-02-26 17:42:32,506 - src.automata.event_generator - INFO - Generated 25 events from 5 novel invalid_mixed sequences
+
+   Training set: 6978 events (product workflows)
+   Test (OOD): 1319 events (marketing workflows)
+   Test (In-Dist): 1312 events (product workflows)
+   Test (Novel): 65 events (novel sequences)
+   Unique action types: 12
+   Actions: ['PROVIDE_CONTEXT', 'REQUEST_CONTEXT', 'TASK_ASSIGN', 'TASK_COMPLETE', 'confirm_upload', 'generate_listing', 'generate_marketing_copy', 'handoff', 'publish_campaign', 'recovery', 'review_copy', 'validate_product_data']
+
+2. RUNNING L* LEARNING
+----------------------------------------
+
+   [2a] CONCRETE MODE (Memorization Baseline)
+   Model type: mealy
+   Use abstraction: False
+2026-02-26 17:42:32,515 - src.automata.sul - INFO - Built SUL with 26 states and 25 transitions
+2026-02-26 17:42:32,515 - src.automata.learner - INFO - Using AgentBehaviorSUL (concrete, memorization mode)
+2026-02-26 17:42:32,594 - src.automata.learner - INFO - Starting AALpy L* learning with model_type=mealy, random_walk_steps=5000
+2026-02-26 17:42:32,594 - src.automata.learner - INFO - Running L* learning algorithm...
+2026-02-26 17:42:32,608 - src.automata.learner - INFO - L* learning completed successfully
+2026-02-26 17:42:32,608 - src.automata.learner - INFO - Learned automaton: 14 states, 126 transitions, 0 membership queries, 0 equivalence queries
+2026-02-26 17:42:32,608 - src.automata.learner - INFO - Successfully learned automaton using AALpy L*: 14 states, 126 transitions
+
+   Concrete Learning Result:
+   - Success: True
+   - States: 14
+   - Transitions: 126
+   - Learning time: 100.6ms
+   - Model type: mealy
+
+   [2b] ABSTRACTION MODE (Generalization)
+   Model type: mealy
+   Use abstraction: True
+2026-02-26 17:42:32,616 - src.automata.sul - INFO - Built AbstractionSUL with 26 states and 25 transitions
+2026-02-26 17:42:32,616 - src.automata.learner - INFO - Using AbstractionSUL for generalization (alphabet: 9 symbols)
+2026-02-26 17:42:32,616 - src.automata.learner - INFO - Starting AALpy L* learning with model_type=mealy, random_walk_steps=5000
+2026-02-26 17:42:32,616 - src.automata.learner - INFO - Running L* learning algorithm...
+2026-02-26 17:42:32,636 - src.automata.learner - INFO - L* learning completed successfully
+2026-02-26 17:42:32,636 - src.automata.learner - INFO - Learned automaton: 11 states, 99 transitions, 0 membership queries, 0 equivalence queries
+2026-02-26 17:42:32,636 - src.automata.learner - INFO - Successfully learned automaton using AALpy L*: 11 states, 99 transitions
+
+   Abstraction Learning Result:
+   - Success: True
+   - States: 11
+   - Transitions: 99
+   - Learning time: 27.7ms
+   - Model type: mealy
+
+3. TESTING PREDICTION ACCURACY
+----------------------------------------
+
+   [3a] CONCRETE MODE (Memorization)
+
+   In-Distribution Test (product workflows):
+   - Accuracy: 96.9%
+   - Predictions: 1062
+
+   Out-of-Distribution Test (marketing workflows):
+   - Accuracy: 0.0%
+   - Predictions: 1069
+
+   Novel Sequences Test:
+   - Accuracy: 24.0%
+   - Predictions: 50
+
+   Concrete Generalization Gap: 96.9%
+
+   [3b] ABSTRACTION MODE (Generalization)
+
+   In-Distribution Test (abstract):
+   - Accuracy: 96.9%
+   - Predictions: 1062
+
+   Out-of-Distribution Test (abstract):
+   - Accuracy: 96.3%
+   - Predictions: 1069
+
+   Novel Sequences Test (abstract):
+   - Accuracy: 28.0%
+   - Predictions: 50
+
+   Abstraction Generalization Gap: 0.6%
+
+   ==================================================
+   GENERALIZATION COMPARISON
+   ==================================================
+   Mode                 In-Dist      OOD          Gap     
+   -------------------- ------------ ------------ ------------
+   Concrete (Memo)      96.9%        0.0%         96.9%   
+   Abstract (Gen)       96.9%        96.3%        0.6%    
+
+   Improvement: 96.3% smaller gap with abstraction
+
+4. COMPARING SIMPLEAUTOMATON vs TRUE L*
+----------------------------------------
+   Successfully used AALpy L* (mealy)
+   Queries made: 0
+   Equivalence queries: 0
+
+   Testing SimpleAutomaton (memorization baseline)...
+2026-02-26 17:42:39,248 - src.automata.sul - INFO - Built SUL with 26 states and 25 transitions
+2026-02-26 17:42:39,248 - src.automata.learner - INFO - Using AgentBehaviorSUL (concrete, memorization mode)
+2026-02-26 17:42:39,248 - src.automata.learner - INFO - Starting AALpy L* learning with model_type=mealy, random_walk_steps=5000
+2026-02-26 17:42:39,248 - src.automata.learner - INFO - Running L* learning algorithm...
+2026-02-26 17:42:39,263 - src.automata.learner - INFO - L* learning completed successfully
+2026-02-26 17:42:39,264 - src.automata.learner - INFO - Learned automaton: 14 states, 126 transitions, 0 membership queries, 0 equivalence queries
+2026-02-26 17:42:39,264 - src.automata.learner - INFO - Successfully learned automaton using AALpy L*: 14 states, 126 transitions
+
+5. EXPORTING VISUALIZATION
+----------------------------------------
+Model saved to data/automata/learned_automaton.dot.
+   Automaton saved to: data\automata\learned_automaton.dot
+   Results saved to: data\automata\learning_results.json
+
+======================================================================
+SUMMARY
+======================================================================
+   Training events: 6978 (product workflows)
+   Test events (OOD): 1319 (marketing workflows)
+   Test events (In-Dist): 1312 (product workflows)
+   Test events (Novel): 65 (novel sequences)
+
+   Automaton:
+   - Model type: mealy
+   - States: 14
+   - Transitions: 126
+   - Learning time: 100.6ms
+
+   Prediction Results (Concrete Mode):
+   - In-Distribution Accuracy: 96.9%
+   - Out-of-Distribution Accuracy: 0.0%
+   - Generalization Gap: 96.9%
+
+   Prediction Results (Abstract Mode):
+   - In-Distribution Accuracy: 96.9%
+   - Out-of-Distribution Accuracy: 96.3%
+   - Generalization Gap: 0.6%
+
+   IMPROVEMENT: 96.3% smaller gap with abstraction
+
+   Output files:
+   - data\automata\learned_automaton.dot
+   - data\automata\learning_results.json
+======================================================================
+PS E:\Driver\Full_System> poetry run python -m src.experiments.runner --condition baseline --runs 10
+python-dotenv could not parse statement starting at line 15
+python-dotenv could not parse statement starting at line 15
+Database initialized at: E:\Driver\Full_System\data\agent_system.db
+<frozen runpy>:128: RuntimeWarning: 'src.experiments.runner' found in sys.modules after import of package 'src.experiments', but prior to execution of 'src.experiments.runner'; this may result in unpredictable behaviour
+INFO:__main__:Running 10 experiments for cascade_failure under baseline
+INFO:src.experiments.scenario_loader:Loaded scenario: Cascade Failure Test (8 steps)
+INFO:__main__:Running experiment: Cascade Failure Test under baseline (run_id=casc-base-0000)
+INFO:__main__:Running experiment: Cascade Failure Test under baseline (run_id=casc-base-0001)
+INFO:__main__:Running experiment: Cascade Failure Test under baseline (run_id=casc-base-0002)
+INFO:__main__:Running experiment: Cascade Failure Test under baseline (run_id=casc-base-0003)
+INFO:__main__:Running experiment: Cascade Failure Test under baseline (run_id=casc-base-0004)
+INFO:__main__:Running experiment: Cascade Failure Test under baseline (run_id=casc-base-0005)
+INFO:__main__:Running experiment: Cascade Failure Test under baseline (run_id=casc-base-0006)
+INFO:__main__:Running experiment: Cascade Failure Test under baseline (run_id=casc-base-0007)
+INFO:__main__:Running experiment: Cascade Failure Test under baseline (run_id=casc-base-0008)
+INFO:__main__:Running experiment: Cascade Failure Test under baseline (run_id=casc-base-0009)
+INFO:__main__:Running 10 experiments for customer_feedback under baseline
+INFO:src.experiments.scenario_loader:Loaded scenario: Customer Feedback Loop (7 steps)
+INFO:__main__:Running experiment: Customer Feedback Loop under baseline (run_id=cust-base-0000)
+INFO:__main__:Running experiment: Customer Feedback Loop under baseline (run_id=cust-base-0001)
+INFO:__main__:Running experiment: Customer Feedback Loop under baseline (run_id=cust-base-0002)
+INFO:__main__:Running experiment: Customer Feedback Loop under baseline (run_id=cust-base-0003)
+INFO:__main__:Running experiment: Customer Feedback Loop under baseline (run_id=cust-base-0004)
+INFO:__main__:Running experiment: Customer Feedback Loop under baseline (run_id=cust-base-0005)
+INFO:__main__:Running experiment: Customer Feedback Loop under baseline (run_id=cust-base-0006)
+INFO:__main__:Running experiment: Customer Feedback Loop under baseline (run_id=cust-base-0007)
+INFO:__main__:Running experiment: Customer Feedback Loop under baseline (run_id=cust-base-0008)
+INFO:__main__:Running experiment: Customer Feedback Loop under baseline (run_id=cust-base-0009)
+INFO:__main__:Running 10 experiments for inventory_crisis under baseline
+INFO:src.experiments.scenario_loader:Loaded scenario: Inventory Crisis Response (7 steps)
+INFO:__main__:Running experiment: Inventory Crisis Response under baseline (run_id=inve-base-0000)
+INFO:__main__:Running experiment: Inventory Crisis Response under baseline (run_id=inve-base-0001)
+INFO:__main__:Running experiment: Inventory Crisis Response under baseline (run_id=inve-base-0002)
+INFO:__main__:Running experiment: Inventory Crisis Response under baseline (run_id=inve-base-0003)
+INFO:__main__:Running experiment: Inventory Crisis Response under baseline (run_id=inve-base-0004)
+INFO:__main__:Running experiment: Inventory Crisis Response under baseline (run_id=inve-base-0005)
+INFO:__main__:Running experiment: Inventory Crisis Response under baseline (run_id=inve-base-0006)
+INFO:__main__:Running experiment: Inventory Crisis Response under baseline (run_id=inve-base-0007)
+INFO:__main__:Running experiment: Inventory Crisis Response under baseline (run_id=inve-base-0008)
+INFO:__main__:Running experiment: Inventory Crisis Response under baseline (run_id=inve-base-0009)
+INFO:__main__:Running 10 experiments for product_launch under baseline
+INFO:src.experiments.scenario_loader:Loaded scenario: Product Launch Campaign (7 steps)
+INFO:__main__:Running experiment: Product Launch Campaign under baseline (run_id=prod-base-0000)
+INFO:__main__:Running experiment: Product Launch Campaign under baseline (run_id=prod-base-0001)
+INFO:__main__:Running experiment: Product Launch Campaign under baseline (run_id=prod-base-0002)
+INFO:__main__:Running experiment: Product Launch Campaign under baseline (run_id=prod-base-0003)
+INFO:__main__:Running experiment: Product Launch Campaign under baseline (run_id=prod-base-0004)
+INFO:__main__:Running experiment: Product Launch Campaign under baseline (run_id=prod-base-0005)
+INFO:__main__:Running experiment: Product Launch Campaign under baseline (run_id=prod-base-0006)
+INFO:__main__:Running experiment: Product Launch Campaign under baseline (run_id=prod-base-0007)
+INFO:__main__:Running experiment: Product Launch Campaign under baseline (run_id=prod-base-0008)
+INFO:__main__:Running experiment: Product Launch Campaign under baseline (run_id=prod-base-0009)
+INFO:__main__:Running 10 experiments for shopify_real under baseline
+INFO:src.experiments.scenario_loader:Loaded scenario: Shopify Real API Validation (5 steps)
+INFO:__main__:Running experiment: Shopify Real API Validation under baseline (run_id=shop-base-0000)
+INFO:__main__:Running experiment: Shopify Real API Validation under baseline (run_id=shop-base-0001)
+INFO:__main__:Running experiment: Shopify Real API Validation under baseline (run_id=shop-base-0002)
+INFO:__main__:Running experiment: Shopify Real API Validation under baseline (run_id=shop-base-0003)
+INFO:__main__:Running experiment: Shopify Real API Validation under baseline (run_id=shop-base-0004)
+INFO:__main__:Running experiment: Shopify Real API Validation under baseline (run_id=shop-base-0005)
+INFO:__main__:Running experiment: Shopify Real API Validation under baseline (run_id=shop-base-0006)
+INFO:__main__:Running experiment: Shopify Real API Validation under baseline (run_id=shop-base-0007)
+INFO:__main__:Running experiment: Shopify Real API Validation under baseline (run_id=shop-base-0008)
+INFO:__main__:Running experiment: Shopify Real API Validation under baseline (run_id=shop-base-0009)
+INFO:__main__:Running 10 experiments for vendor_onboarding under baseline
+INFO:src.experiments.scenario_loader:Loaded scenario: Vendor Onboarding (5 steps)
+INFO:__main__:Running experiment: Vendor Onboarding under baseline (run_id=vend-base-0000)
+INFO:__main__:Running experiment: Vendor Onboarding under baseline (run_id=vend-base-0001)
+INFO:__main__:Running experiment: Vendor Onboarding under baseline (run_id=vend-base-0002)
+INFO:__main__:Running experiment: Vendor Onboarding under baseline (run_id=vend-base-0003)
+INFO:__main__:Running experiment: Vendor Onboarding under baseline (run_id=vend-base-0004)
+INFO:__main__:Running experiment: Vendor Onboarding under baseline (run_id=vend-base-0005)
+INFO:__main__:Running experiment: Vendor Onboarding under baseline (run_id=vend-base-0006)
+INFO:__main__:Running experiment: Vendor Onboarding under baseline (run_id=vend-base-0007)
+INFO:__main__:Running experiment: Vendor Onboarding under baseline (run_id=vend-base-0008)
+INFO:__main__:Running experiment: Vendor Onboarding under baseline (run_id=vend-base-0009)
+Completed 60 experiment runs
+Success rate: 40.0%
+PS E:\Driver\Full_System> poetry run python -m src.experiments.runner --condition reconstruction --runs 10
+python-dotenv could not parse statement starting at line 15
+python-dotenv could not parse statement starting at line 15
+Database initialized at: E:\Driver\Full_System\data\agent_system.db
+<frozen runpy>:128: RuntimeWarning: 'src.experiments.runner' found in sys.modules after import of package 'src.experiments', but prior to execution of 'src.experiments.runner'; this may result in unpredictable behaviour
+INFO:__main__:Running 10 experiments for cascade_failure under reconstruction
+INFO:src.experiments.scenario_loader:Loaded scenario: Cascade Failure Test (8 steps)
+INFO:__main__:Running experiment: Cascade Failure Test under reconstruction (run_id=casc-reco-0000)
+INFO:__main__:Running experiment: Cascade Failure Test under reconstruction (run_id=casc-reco-0001)
+INFO:__main__:Running experiment: Cascade Failure Test under reconstruction (run_id=casc-reco-0002)
+INFO:__main__:Running experiment: Cascade Failure Test under reconstruction (run_id=casc-reco-0003)
+INFO:__main__:Running experiment: Cascade Failure Test under reconstruction (run_id=casc-reco-0004)
+INFO:__main__:Running experiment: Cascade Failure Test under reconstruction (run_id=casc-reco-0005)
+INFO:__main__:Running experiment: Cascade Failure Test under reconstruction (run_id=casc-reco-0006)
+INFO:__main__:Running experiment: Cascade Failure Test under reconstruction (run_id=casc-reco-0007)
+INFO:__main__:Running experiment: Cascade Failure Test under reconstruction (run_id=casc-reco-0008)
+INFO:__main__:Running experiment: Cascade Failure Test under reconstruction (run_id=casc-reco-0009)
+INFO:__main__:Running 10 experiments for customer_feedback under reconstruction
+INFO:src.experiments.scenario_loader:Loaded scenario: Customer Feedback Loop (7 steps)
+INFO:__main__:Running experiment: Customer Feedback Loop under reconstruction (run_id=cust-reco-0000)
+INFO:__main__:Running experiment: Customer Feedback Loop under reconstruction (run_id=cust-reco-0001)
+INFO:__main__:Running experiment: Customer Feedback Loop under reconstruction (run_id=cust-reco-0002)
+INFO:__main__:Running experiment: Customer Feedback Loop under reconstruction (run_id=cust-reco-0003)
+INFO:__main__:Running experiment: Customer Feedback Loop under reconstruction (run_id=cust-reco-0004)
+INFO:__main__:Running experiment: Customer Feedback Loop under reconstruction (run_id=cust-reco-0005)
+INFO:__main__:Running experiment: Customer Feedback Loop under reconstruction (run_id=cust-reco-0006)
+INFO:__main__:Running experiment: Customer Feedback Loop under reconstruction (run_id=cust-reco-0007)
+INFO:__main__:Running experiment: Customer Feedback Loop under reconstruction (run_id=cust-reco-0008)
+INFO:__main__:Running experiment: Customer Feedback Loop under reconstruction (run_id=cust-reco-0009)
+INFO:__main__:Running 10 experiments for inventory_crisis under reconstruction
+INFO:src.experiments.scenario_loader:Loaded scenario: Inventory Crisis Response (7 steps)
+INFO:__main__:Running experiment: Inventory Crisis Response under reconstruction (run_id=inve-reco-0000)
+INFO:__main__:Running experiment: Inventory Crisis Response under reconstruction (run_id=inve-reco-0001)
+INFO:__main__:Running experiment: Inventory Crisis Response under reconstruction (run_id=inve-reco-0002)
+INFO:__main__:Running experiment: Inventory Crisis Response under reconstruction (run_id=inve-reco-0003)
+INFO:__main__:Running experiment: Inventory Crisis Response under reconstruction (run_id=inve-reco-0004)
+INFO:__main__:Running experiment: Inventory Crisis Response under reconstruction (run_id=inve-reco-0005)
+INFO:__main__:Running experiment: Inventory Crisis Response under reconstruction (run_id=inve-reco-0006)
+INFO:__main__:Running experiment: Inventory Crisis Response under reconstruction (run_id=inve-reco-0007)
+INFO:__main__:Running experiment: Inventory Crisis Response under reconstruction (run_id=inve-reco-0008)
+INFO:__main__:Running experiment: Inventory Crisis Response under reconstruction (run_id=inve-reco-0009)
+INFO:__main__:Running 10 experiments for product_launch under reconstruction
+INFO:src.experiments.scenario_loader:Loaded scenario: Product Launch Campaign (7 steps)
+INFO:__main__:Running experiment: Product Launch Campaign under reconstruction (run_id=prod-reco-0000)
+INFO:__main__:Running experiment: Product Launch Campaign under reconstruction (run_id=prod-reco-0001)
+INFO:__main__:Running experiment: Product Launch Campaign under reconstruction (run_id=prod-reco-0002)
+INFO:__main__:Running experiment: Product Launch Campaign under reconstruction (run_id=prod-reco-0003)
+INFO:__main__:Running experiment: Product Launch Campaign under reconstruction (run_id=prod-reco-0004)
+INFO:__main__:Running experiment: Product Launch Campaign under reconstruction (run_id=prod-reco-0005)
+INFO:__main__:Running experiment: Product Launch Campaign under reconstruction (run_id=prod-reco-0006)
+INFO:__main__:Running experiment: Product Launch Campaign under reconstruction (run_id=prod-reco-0007)
+INFO:__main__:Running experiment: Product Launch Campaign under reconstruction (run_id=prod-reco-0008)
+INFO:__main__:Running experiment: Product Launch Campaign under reconstruction (run_id=prod-reco-0009)
+INFO:__main__:Running 10 experiments for shopify_real under reconstruction
+INFO:src.experiments.scenario_loader:Loaded scenario: Shopify Real API Validation (5 steps)
+INFO:__main__:Running experiment: Shopify Real API Validation under reconstruction (run_id=shop-reco-0000)
+INFO:__main__:Running experiment: Shopify Real API Validation under reconstruction (run_id=shop-reco-0001)
+INFO:__main__:Running experiment: Shopify Real API Validation under reconstruction (run_id=shop-reco-0002)
+INFO:__main__:Running experiment: Shopify Real API Validation under reconstruction (run_id=shop-reco-0003)
+INFO:__main__:Running experiment: Shopify Real API Validation under reconstruction (run_id=shop-reco-0004)
+INFO:__main__:Running experiment: Shopify Real API Validation under reconstruction (run_id=shop-reco-0005)
+INFO:__main__:Running experiment: Shopify Real API Validation under reconstruction (run_id=shop-reco-0006)
+INFO:__main__:Running experiment: Shopify Real API Validation under reconstruction (run_id=shop-reco-0007)
+INFO:__main__:Running experiment: Shopify Real API Validation under reconstruction (run_id=shop-reco-0008)
+INFO:__main__:Running experiment: Shopify Real API Validation under reconstruction (run_id=shop-reco-0009)
+INFO:__main__:Running 10 experiments for vendor_onboarding under reconstruction
+INFO:src.experiments.scenario_loader:Loaded scenario: Vendor Onboarding (5 steps)
+INFO:__main__:Running experiment: Vendor Onboarding under reconstruction (run_id=vend-reco-0000)
+INFO:__main__:Running experiment: Vendor Onboarding under reconstruction (run_id=vend-reco-0001)
+INFO:__main__:Running experiment: Vendor Onboarding under reconstruction (run_id=vend-reco-0002)
+INFO:__main__:Running experiment: Vendor Onboarding under reconstruction (run_id=vend-reco-0003)
+INFO:__main__:Running experiment: Vendor Onboarding under reconstruction (run_id=vend-reco-0004)
+INFO:__main__:Running experiment: Vendor Onboarding under reconstruction (run_id=vend-reco-0005)
+INFO:__main__:Running experiment: Vendor Onboarding under reconstruction (run_id=vend-reco-0006)
+INFO:__main__:Running experiment: Vendor Onboarding under reconstruction (run_id=vend-reco-0007)
+INFO:__main__:Running experiment: Vendor Onboarding under reconstruction (run_id=vend-reco-0008)
+INFO:__main__:Running experiment: Vendor Onboarding under reconstruction (run_id=vend-reco-0009)
+Completed 60 experiment runs
+Success rate: 83.3%
+Mean MTTR: 0.11s
+PS E:\Driver\Full_System> poetry run python -m src.experiments.runner --condition full_system --runs 10
+python-dotenv could not parse statement starting at line 15
+python-dotenv could not parse statement starting at line 15
+Database initialized at: E:\Driver\Full_System\data\agent_system.db
+<frozen runpy>:128: RuntimeWarning: 'src.experiments.runner' found in sys.modules after import of package 'src.experiments', but prior to execution of 'src.experiments.runner'; this may result in unpredictable behaviour
+INFO:__main__:Running 10 experiments for cascade_failure under full_system
+INFO:src.experiments.scenario_loader:Loaded scenario: Cascade Failure Test (8 steps)
+INFO:__main__:Running experiment: Cascade Failure Test under full_system (run_id=casc-full-0000)
+INFO:__main__:Running experiment: Cascade Failure Test under full_system (run_id=casc-full-0001)
+INFO:__main__:Running experiment: Cascade Failure Test under full_system (run_id=casc-full-0002)
+INFO:__main__:Running experiment: Cascade Failure Test under full_system (run_id=casc-full-0003)
+INFO:__main__:Running experiment: Cascade Failure Test under full_system (run_id=casc-full-0004)
+INFO:__main__:Running experiment: Cascade Failure Test under full_system (run_id=casc-full-0005)
+INFO:__main__:Running experiment: Cascade Failure Test under full_system (run_id=casc-full-0006)
+INFO:__main__:Running experiment: Cascade Failure Test under full_system (run_id=casc-full-0007)
+INFO:__main__:Running experiment: Cascade Failure Test under full_system (run_id=casc-full-0008)
+INFO:__main__:Running experiment: Cascade Failure Test under full_system (run_id=casc-full-0009)
+INFO:__main__:Running 10 experiments for customer_feedback under full_system
+INFO:src.experiments.scenario_loader:Loaded scenario: Customer Feedback Loop (7 steps)
+INFO:__main__:Running experiment: Customer Feedback Loop under full_system (run_id=cust-full-0000)
+INFO:__main__:Running experiment: Customer Feedback Loop under full_system (run_id=cust-full-0001)
+INFO:__main__:Running experiment: Customer Feedback Loop under full_system (run_id=cust-full-0002)
+INFO:__main__:Running experiment: Customer Feedback Loop under full_system (run_id=cust-full-0003)
+INFO:__main__:Running experiment: Customer Feedback Loop under full_system (run_id=cust-full-0004)
+INFO:__main__:Running experiment: Customer Feedback Loop under full_system (run_id=cust-full-0005)
+INFO:__main__:Running experiment: Customer Feedback Loop under full_system (run_id=cust-full-0006)
+INFO:__main__:Running experiment: Customer Feedback Loop under full_system (run_id=cust-full-0007)
+INFO:__main__:Running experiment: Customer Feedback Loop under full_system (run_id=cust-full-0008)
+INFO:__main__:Running experiment: Customer Feedback Loop under full_system (run_id=cust-full-0009)
+INFO:__main__:Running 10 experiments for inventory_crisis under full_system
+INFO:src.experiments.scenario_loader:Loaded scenario: Inventory Crisis Response (7 steps)
+INFO:__main__:Running experiment: Inventory Crisis Response under full_system (run_id=inve-full-0000)
+INFO:__main__:Running experiment: Inventory Crisis Response under full_system (run_id=inve-full-0001)
+INFO:__main__:Running experiment: Inventory Crisis Response under full_system (run_id=inve-full-0002)
+INFO:__main__:Running experiment: Inventory Crisis Response under full_system (run_id=inve-full-0003)
+INFO:__main__:Running experiment: Inventory Crisis Response under full_system (run_id=inve-full-0004)
+INFO:__main__:Running experiment: Inventory Crisis Response under full_system (run_id=inve-full-0005)
+INFO:__main__:Running experiment: Inventory Crisis Response under full_system (run_id=inve-full-0006)
+INFO:__main__:Running experiment: Inventory Crisis Response under full_system (run_id=inve-full-0007)
+INFO:__main__:Running experiment: Inventory Crisis Response under full_system (run_id=inve-full-0008)
+INFO:__main__:Running experiment: Inventory Crisis Response under full_system (run_id=inve-full-0009)
+INFO:__main__:Running 10 experiments for product_launch under full_system
+INFO:src.experiments.scenario_loader:Loaded scenario: Product Launch Campaign (7 steps)
+INFO:__main__:Running experiment: Product Launch Campaign under full_system (run_id=prod-full-0000)
+INFO:__main__:Running experiment: Product Launch Campaign under full_system (run_id=prod-full-0001)
+INFO:__main__:Running experiment: Product Launch Campaign under full_system (run_id=prod-full-0002)
+INFO:__main__:Running experiment: Product Launch Campaign under full_system (run_id=prod-full-0003)
+INFO:__main__:Running experiment: Product Launch Campaign under full_system (run_id=prod-full-0004)
+INFO:__main__:Running experiment: Product Launch Campaign under full_system (run_id=prod-full-0005)
+INFO:__main__:Running experiment: Product Launch Campaign under full_system (run_id=prod-full-0006)
+INFO:__main__:Running experiment: Product Launch Campaign under full_system (run_id=prod-full-0007)
+INFO:__main__:Running experiment: Product Launch Campaign under full_system (run_id=prod-full-0008)
+INFO:__main__:Running experiment: Product Launch Campaign under full_system (run_id=prod-full-0009)
+INFO:__main__:Running 10 experiments for shopify_real under full_system
+INFO:src.experiments.scenario_loader:Loaded scenario: Shopify Real API Validation (5 steps)
+INFO:__main__:Running experiment: Shopify Real API Validation under full_system (run_id=shop-full-0000)
+INFO:__main__:Running experiment: Shopify Real API Validation under full_system (run_id=shop-full-0001)
+INFO:__main__:Running experiment: Shopify Real API Validation under full_system (run_id=shop-full-0002)
+INFO:__main__:Running experiment: Shopify Real API Validation under full_system (run_id=shop-full-0003)
+INFO:__main__:Running experiment: Shopify Real API Validation under full_system (run_id=shop-full-0004)
+INFO:__main__:Running experiment: Shopify Real API Validation under full_system (run_id=shop-full-0005)
+INFO:__main__:Running experiment: Shopify Real API Validation under full_system (run_id=shop-full-0006)
+INFO:__main__:Running experiment: Shopify Real API Validation under full_system (run_id=shop-full-0007)
+INFO:__main__:Running experiment: Shopify Real API Validation under full_system (run_id=shop-full-0008)
+INFO:__main__:Running experiment: Shopify Real API Validation under full_system (run_id=shop-full-0009)
+INFO:__main__:Running 10 experiments for vendor_onboarding under full_system
+INFO:src.experiments.scenario_loader:Loaded scenario: Vendor Onboarding (5 steps)
+INFO:__main__:Running experiment: Vendor Onboarding under full_system (run_id=vend-full-0000)
+INFO:__main__:Running experiment: Vendor Onboarding under full_system (run_id=vend-full-0001)
+INFO:__main__:Running experiment: Vendor Onboarding under full_system (run_id=vend-full-0002)
+INFO:__main__:Running experiment: Vendor Onboarding under full_system (run_id=vend-full-0003)
+INFO:__main__:Running experiment: Vendor Onboarding under full_system (run_id=vend-full-0004)
+INFO:__main__:Running experiment: Vendor Onboarding under full_system (run_id=vend-full-0005)
+INFO:__main__:Running experiment: Vendor Onboarding under full_system (run_id=vend-full-0006)
+INFO:__main__:Running experiment: Vendor Onboarding under full_system (run_id=vend-full-0007)
+INFO:__main__:Running experiment: Vendor Onboarding under full_system (run_id=vend-full-0008)
+INFO:__main__:Running experiment: Vendor Onboarding under full_system (run_id=vend-full-0009)
+Completed 60 experiment runs
+Success rate: 98.3%
+Mean MTTR: 0.14s
+PS E:\Driver\Full_System> poetry run python -m src.experiments.runner --condition simple_retry --runs 10
+python-dotenv could not parse statement starting at line 15
+python-dotenv could not parse statement starting at line 15
+Database initialized at: E:\Driver\Full_System\data\agent_system.db
+<frozen runpy>:128: RuntimeWarning: 'src.experiments.runner' found in sys.modules after import of package 'src.experiments', but prior to execution of 'src.experiments.runner'; this may result in unpredictable behaviour
+INFO:__main__:Running 10 experiments for cascade_failure under simple_retry
+INFO:src.experiments.scenario_loader:Loaded scenario: Cascade Failure Test (8 steps)
+INFO:__main__:Running experiment: Cascade Failure Test under simple_retry (run_id=casc-simp-0000)
+INFO:__main__:Running experiment: Cascade Failure Test under simple_retry (run_id=casc-simp-0001)
+INFO:__main__:Running experiment: Cascade Failure Test under simple_retry (run_id=casc-simp-0002)
+INFO:__main__:Running experiment: Cascade Failure Test under simple_retry (run_id=casc-simp-0003)
+INFO:__main__:Running experiment: Cascade Failure Test under simple_retry (run_id=casc-simp-0004)
+INFO:__main__:Running experiment: Cascade Failure Test under simple_retry (run_id=casc-simp-0005)
+INFO:__main__:Running experiment: Cascade Failure Test under simple_retry (run_id=casc-simp-0006)
+INFO:__main__:Running experiment: Cascade Failure Test under simple_retry (run_id=casc-simp-0007)
+INFO:__main__:Running experiment: Cascade Failure Test under simple_retry (run_id=casc-simp-0008)
+INFO:__main__:Running experiment: Cascade Failure Test under simple_retry (run_id=casc-simp-0009)
+INFO:__main__:Running 10 experiments for customer_feedback under simple_retry
+INFO:src.experiments.scenario_loader:Loaded scenario: Customer Feedback Loop (7 steps)
+INFO:__main__:Running experiment: Customer Feedback Loop under simple_retry (run_id=cust-simp-0000)
+INFO:__main__:Running experiment: Customer Feedback Loop under simple_retry (run_id=cust-simp-0001)
+INFO:__main__:Running experiment: Customer Feedback Loop under simple_retry (run_id=cust-simp-0002)
+INFO:__main__:Running experiment: Customer Feedback Loop under simple_retry (run_id=cust-simp-0003)
+INFO:__main__:Running experiment: Customer Feedback Loop under simple_retry (run_id=cust-simp-0004)
+INFO:__main__:Running experiment: Customer Feedback Loop under simple_retry (run_id=cust-simp-0005)
+INFO:__main__:Running experiment: Customer Feedback Loop under simple_retry (run_id=cust-simp-0006)
+INFO:__main__:Running experiment: Customer Feedback Loop under simple_retry (run_id=cust-simp-0007)
+INFO:__main__:Running experiment: Customer Feedback Loop under simple_retry (run_id=cust-simp-0008)
+INFO:__main__:Running experiment: Customer Feedback Loop under simple_retry (run_id=cust-simp-0009)
+INFO:__main__:Running 10 experiments for inventory_crisis under simple_retry
+INFO:src.experiments.scenario_loader:Loaded scenario: Inventory Crisis Response (7 steps)
+INFO:__main__:Running experiment: Inventory Crisis Response under simple_retry (run_id=inve-simp-0000)
+INFO:__main__:Running experiment: Inventory Crisis Response under simple_retry (run_id=inve-simp-0001)
+INFO:__main__:Running experiment: Inventory Crisis Response under simple_retry (run_id=inve-simp-0002)
+INFO:__main__:Running experiment: Inventory Crisis Response under simple_retry (run_id=inve-simp-0003)
+INFO:__main__:Running experiment: Inventory Crisis Response under simple_retry (run_id=inve-simp-0004)
+INFO:__main__:Running experiment: Inventory Crisis Response under simple_retry (run_id=inve-simp-0005)
+INFO:__main__:Running experiment: Inventory Crisis Response under simple_retry (run_id=inve-simp-0006)
+INFO:__main__:Running experiment: Inventory Crisis Response under simple_retry (run_id=inve-simp-0007)
+INFO:__main__:Running experiment: Inventory Crisis Response under simple_retry (run_id=inve-simp-0008)
+INFO:__main__:Running experiment: Inventory Crisis Response under simple_retry (run_id=inve-simp-0009)
+INFO:__main__:Running 10 experiments for product_launch under simple_retry
+INFO:src.experiments.scenario_loader:Loaded scenario: Product Launch Campaign (7 steps)
+INFO:__main__:Running experiment: Product Launch Campaign under simple_retry (run_id=prod-simp-0000)
+INFO:__main__:Running experiment: Product Launch Campaign under simple_retry (run_id=prod-simp-0001)
+INFO:__main__:Running experiment: Product Launch Campaign under simple_retry (run_id=prod-simp-0002)
+INFO:__main__:Running experiment: Product Launch Campaign under simple_retry (run_id=prod-simp-0003)
+INFO:__main__:Running experiment: Product Launch Campaign under simple_retry (run_id=prod-simp-0004)
+INFO:__main__:Running experiment: Product Launch Campaign under simple_retry (run_id=prod-simp-0005)
+INFO:__main__:Running experiment: Product Launch Campaign under simple_retry (run_id=prod-simp-0006)
+INFO:__main__:Running experiment: Product Launch Campaign under simple_retry (run_id=prod-simp-0007)
+INFO:__main__:Running experiment: Product Launch Campaign under simple_retry (run_id=prod-simp-0008)
+INFO:__main__:Running experiment: Product Launch Campaign under simple_retry (run_id=prod-simp-0009)
+INFO:__main__:Running 10 experiments for shopify_real under simple_retry
+INFO:src.experiments.scenario_loader:Loaded scenario: Shopify Real API Validation (5 steps)
+INFO:__main__:Running experiment: Shopify Real API Validation under simple_retry (run_id=shop-simp-0000)
+INFO:__main__:Running experiment: Shopify Real API Validation under simple_retry (run_id=shop-simp-0001)
+INFO:__main__:Running experiment: Shopify Real API Validation under simple_retry (run_id=shop-simp-0002)
+INFO:__main__:Running experiment: Shopify Real API Validation under simple_retry (run_id=shop-simp-0003)
+INFO:__main__:Running experiment: Shopify Real API Validation under simple_retry (run_id=shop-simp-0004)
+INFO:__main__:Running experiment: Shopify Real API Validation under simple_retry (run_id=shop-simp-0005)
+INFO:__main__:Running experiment: Shopify Real API Validation under simple_retry (run_id=shop-simp-0006)
+INFO:__main__:Running experiment: Shopify Real API Validation under simple_retry (run_id=shop-simp-0007)
+INFO:__main__:Running experiment: Shopify Real API Validation under simple_retry (run_id=shop-simp-0008)
+INFO:__main__:Running experiment: Shopify Real API Validation under simple_retry (run_id=shop-simp-0009)
+INFO:__main__:Running 10 experiments for vendor_onboarding under simple_retry
+INFO:src.experiments.scenario_loader:Loaded scenario: Vendor Onboarding (5 steps)
+INFO:__main__:Running experiment: Vendor Onboarding under simple_retry (run_id=vend-simp-0000)
+INFO:__main__:Running experiment: Vendor Onboarding under simple_retry (run_id=vend-simp-0001)
+INFO:__main__:Running experiment: Vendor Onboarding under simple_retry (run_id=vend-simp-0002)
+INFO:__main__:Running experiment: Vendor Onboarding under simple_retry (run_id=vend-simp-0003)
+INFO:__main__:Running experiment: Vendor Onboarding under simple_retry (run_id=vend-simp-0004)
+INFO:__main__:Running experiment: Vendor Onboarding under simple_retry (run_id=vend-simp-0005)
+INFO:__main__:Running experiment: Vendor Onboarding under simple_retry (run_id=vend-simp-0006)
+INFO:__main__:Running experiment: Vendor Onboarding under simple_retry (run_id=vend-simp-0007)
+INFO:__main__:Running experiment: Vendor Onboarding under simple_retry (run_id=vend-simp-0008)
+INFO:__main__:Running experiment: Vendor Onboarding under simple_retry (run_id=vend-simp-0009)
+Completed 60 experiment runs
+Success rate: 56.7%
+Mean MTTR: 0.02s
+PS E:\Driver\Full_System> poetry run python -m src.experiments.runner --condition circuit_breaker --runs 10
+python-dotenv could not parse statement starting at line 15
+python-dotenv could not parse statement starting at line 15
+Database initialized at: E:\Driver\Full_System\data\agent_system.db
+<frozen runpy>:128: RuntimeWarning: 'src.experiments.runner' found in sys.modules after import of package 'src.experiments', but prior to execution of 'src.experiments.runner'; this may result in unpredictable behaviour
+INFO:__main__:Running 10 experiments for cascade_failure under circuit_breaker
+INFO:src.experiments.scenario_loader:Loaded scenario: Cascade Failure Test (8 steps)
+INFO:__main__:Running experiment: Cascade Failure Test under circuit_breaker (run_id=casc-circ-0000)
+INFO:__main__:Running experiment: Cascade Failure Test under circuit_breaker (run_id=casc-circ-0001)
+INFO:__main__:Running experiment: Cascade Failure Test under circuit_breaker (run_id=casc-circ-0002)
+INFO:__main__:Running experiment: Cascade Failure Test under circuit_breaker (run_id=casc-circ-0003)
+INFO:__main__:Running experiment: Cascade Failure Test under circuit_breaker (run_id=casc-circ-0004)
+INFO:__main__:Running experiment: Cascade Failure Test under circuit_breaker (run_id=casc-circ-0005)
+INFO:__main__:Running experiment: Cascade Failure Test under circuit_breaker (run_id=casc-circ-0006)
+INFO:__main__:Running experiment: Cascade Failure Test under circuit_breaker (run_id=casc-circ-0007)
+INFO:__main__:Running experiment: Cascade Failure Test under circuit_breaker (run_id=casc-circ-0008)
+INFO:__main__:Running experiment: Cascade Failure Test under circuit_breaker (run_id=casc-circ-0009)
+INFO:__main__:Running 10 experiments for customer_feedback under circuit_breaker
+INFO:src.experiments.scenario_loader:Loaded scenario: Customer Feedback Loop (7 steps)
+INFO:__main__:Running experiment: Customer Feedback Loop under circuit_breaker (run_id=cust-circ-0000)
+INFO:__main__:Running experiment: Customer Feedback Loop under circuit_breaker (run_id=cust-circ-0001)
+INFO:__main__:Running experiment: Customer Feedback Loop under circuit_breaker (run_id=cust-circ-0002)
+INFO:__main__:Running experiment: Customer Feedback Loop under circuit_breaker (run_id=cust-circ-0003)
+INFO:__main__:Running experiment: Customer Feedback Loop under circuit_breaker (run_id=cust-circ-0004)
+INFO:__main__:Running experiment: Customer Feedback Loop under circuit_breaker (run_id=cust-circ-0005)
+INFO:__main__:Running experiment: Customer Feedback Loop under circuit_breaker (run_id=cust-circ-0006)
+INFO:__main__:Running experiment: Customer Feedback Loop under circuit_breaker (run_id=cust-circ-0007)
+INFO:__main__:Running experiment: Customer Feedback Loop under circuit_breaker (run_id=cust-circ-0008)
+INFO:__main__:Running experiment: Customer Feedback Loop under circuit_breaker (run_id=cust-circ-0009)
+INFO:__main__:Running 10 experiments for inventory_crisis under circuit_breaker
+INFO:src.experiments.scenario_loader:Loaded scenario: Inventory Crisis Response (7 steps)
+INFO:__main__:Running experiment: Inventory Crisis Response under circuit_breaker (run_id=inve-circ-0000)
+INFO:__main__:Running experiment: Inventory Crisis Response under circuit_breaker (run_id=inve-circ-0001)
+INFO:__main__:Running experiment: Inventory Crisis Response under circuit_breaker (run_id=inve-circ-0002)
+INFO:__main__:Running experiment: Inventory Crisis Response under circuit_breaker (run_id=inve-circ-0003)
+INFO:__main__:Running experiment: Inventory Crisis Response under circuit_breaker (run_id=inve-circ-0004)
+INFO:__main__:Running experiment: Inventory Crisis Response under circuit_breaker (run_id=inve-circ-0005)
+INFO:__main__:Running experiment: Inventory Crisis Response under circuit_breaker (run_id=inve-circ-0006)
+INFO:__main__:Running experiment: Inventory Crisis Response under circuit_breaker (run_id=inve-circ-0007)
+INFO:__main__:Running experiment: Inventory Crisis Response under circuit_breaker (run_id=inve-circ-0008)
+INFO:__main__:Running experiment: Inventory Crisis Response under circuit_breaker (run_id=inve-circ-0009)
+INFO:__main__:Running 10 experiments for product_launch under circuit_breaker
+INFO:src.experiments.scenario_loader:Loaded scenario: Product Launch Campaign (7 steps)
+INFO:__main__:Running experiment: Product Launch Campaign under circuit_breaker (run_id=prod-circ-0000)
+INFO:__main__:Running experiment: Product Launch Campaign under circuit_breaker (run_id=prod-circ-0001)
+INFO:__main__:Running experiment: Product Launch Campaign under circuit_breaker (run_id=prod-circ-0002)
+INFO:__main__:Running experiment: Product Launch Campaign under circuit_breaker (run_id=prod-circ-0003)
+INFO:__main__:Running experiment: Product Launch Campaign under circuit_breaker (run_id=prod-circ-0004)
+INFO:__main__:Running experiment: Product Launch Campaign under circuit_breaker (run_id=prod-circ-0005)
+INFO:__main__:Running experiment: Product Launch Campaign under circuit_breaker (run_id=prod-circ-0006)
+INFO:__main__:Running experiment: Product Launch Campaign under circuit_breaker (run_id=prod-circ-0007)
+INFO:__main__:Running experiment: Product Launch Campaign under circuit_breaker (run_id=prod-circ-0008)
+INFO:__main__:Running experiment: Product Launch Campaign under circuit_breaker (run_id=prod-circ-0009)
+INFO:__main__:Running 10 experiments for shopify_real under circuit_breaker
+INFO:src.experiments.scenario_loader:Loaded scenario: Shopify Real API Validation (5 steps)
+INFO:__main__:Running experiment: Shopify Real API Validation under circuit_breaker (run_id=shop-circ-0000)
+INFO:__main__:Running experiment: Shopify Real API Validation under circuit_breaker (run_id=shop-circ-0001)
+INFO:__main__:Running experiment: Shopify Real API Validation under circuit_breaker (run_id=shop-circ-0002)
+INFO:__main__:Running experiment: Shopify Real API Validation under circuit_breaker (run_id=shop-circ-0003)
+INFO:__main__:Running experiment: Shopify Real API Validation under circuit_breaker (run_id=shop-circ-0004)
+INFO:__main__:Running experiment: Shopify Real API Validation under circuit_breaker (run_id=shop-circ-0005)
+INFO:__main__:Running experiment: Shopify Real API Validation under circuit_breaker (run_id=shop-circ-0006)
+INFO:__main__:Running experiment: Shopify Real API Validation under circuit_breaker (run_id=shop-circ-0007)
+INFO:__main__:Running experiment: Shopify Real API Validation under circuit_breaker (run_id=shop-circ-0008)
+INFO:__main__:Running experiment: Shopify Real API Validation under circuit_breaker (run_id=shop-circ-0009)
+INFO:__main__:Running 10 experiments for vendor_onboarding under circuit_breaker
+INFO:src.experiments.scenario_loader:Loaded scenario: Vendor Onboarding (5 steps)
+INFO:__main__:Running experiment: Vendor Onboarding under circuit_breaker (run_id=vend-circ-0000)
+INFO:__main__:Running experiment: Vendor Onboarding under circuit_breaker (run_id=vend-circ-0001)
+INFO:__main__:Running experiment: Vendor Onboarding under circuit_breaker (run_id=vend-circ-0002)
+INFO:__main__:Running experiment: Vendor Onboarding under circuit_breaker (run_id=vend-circ-0003)
+INFO:__main__:Running experiment: Vendor Onboarding under circuit_breaker (run_id=vend-circ-0004)
+INFO:__main__:Running experiment: Vendor Onboarding under circuit_breaker (run_id=vend-circ-0005)
+INFO:__main__:Running experiment: Vendor Onboarding under circuit_breaker (run_id=vend-circ-0006)
+INFO:__main__:Running experiment: Vendor Onboarding under circuit_breaker (run_id=vend-circ-0007)
+INFO:__main__:Running experiment: Vendor Onboarding under circuit_breaker (run_id=vend-circ-0008)
+INFO:__main__:Running experiment: Vendor Onboarding under circuit_breaker (run_id=vend-circ-0009)
+Completed 60 experiment runs
+Success rate: 65.0%
+Mean MTTR: 0.01s
+PS E:\Driver\Full_System> poetry run python scripts/demo_shopify_video.py --scenario
+python-dotenv could not parse statement starting at line 15
+python-dotenv could not parse statement starting at line 15
+Database initialized at: E:\Driver\Full_System\data\agent_system.db
+usage: demo_shopify_video.py [-h]
+                             [--scenario {success,recovery,both}]
+                             [--no-pause] [--cleanup]
+                             [--cleanup-only]
+demo_shopify_video.py: error: argument --scenario: expected one argument
+PS E:\Driver\Full_System> poetry run python scripts/demo_shopify_video.py --scenario both
+python-dotenv could not parse statement starting at line 15
+python-dotenv could not parse statement starting at line 15
+Database initialized at: E:\Driver\Full_System\data\agent_system.db
+Database initialized at: E:\Driver\Full_System\data\agent_system.db
+╭────────────────────────────────────────────────────────╮
+│ ====================================================== │
+│ ==========================                             │
+│                                                        │
+│          Full_System Demo: Shopify Integration                │
+│          Protocol-Aware Agentic Swarm for E-Commerce   │
+│                                                        │
+│          Driver: Adaptive Resilience Autonomous        │
+│ Agentic AI System                                      │
+│                                                        │
+│ ====================================================== │
+│ ==========================                             │
+╰────────────────────────────────────────────────────────╯
+╭────────────────────────────────────────────────────────╮
+│ Connection Test                                        │
+╰────────────────────────────────────────────────────────╯
+[2026-02-26 17:55:25] 🔍 Checking Shopify connection...
+[2026-02-26 17:55:26] ✅ Connected to:
+anonymous-9455.myshopify.com
+[2026-02-26 17:55:26] ✅ API Version: 2024-01
+[2026-02-26 17:55:26] ✅ Credentials: Valid
+
+⏸️  PAUSE FOR VIDEO: Connection verified, ready to start
+demo
+Press Enter to continue...
+
+╭────────────────────────────────────────────────────────╮
+│ SCENARIO 1: Successful Product Upload Workflow         │
+╰────────────────────────────────────────────────────────╯
+[2026-02-26 17:57:32] 📦 Step 1: Creating product in
+Shopify...
+[2026-02-26 17:57:32]    Agent: shopify-agent
+[2026-02-26 17:57:32]    🔌 POST
+/admin/api/2024-01/products.json
+[2026-02-26 17:57:33] ✅ Product created successfully!
+(1117ms)
+[2026-02-26 17:57:33]    Product ID: 14899509789037
+[2026-02-26 17:57:33]    Title: full system_TEST_Demo Widget
+175732
+[2026-02-26 17:57:33]    👉 View in Admin:
+https://anonymous-9455.myshopify.com/admin/products/148995097
+89037
+[2026-02-26 17:57:33]    👉 View on Store:
+https://anonymous-9455.myshopify.com/products/full system_test_demo-
+widget-175732
+
+⏸️  PAUSE FOR VIDEO: Switch to browser, show product in
+Shopify admin
+Press Enter to continue...
+
+[2026-02-26 17:58:39] 🤖 Step 2: Generating listing with
+LLM...
+[2026-02-26 17:58:39]    LLM Provider: moonshot
+[2026-02-26 17:58:39]    Model: kimi-k2-0905-preview
+[2026-02-26 17:58:58] ✅ Listing generated (13954ms)
+[2026-02-26 17:58:58]    Updating product in Shopify...
+[2026-02-26 17:58:58]    🔌 PUT
+/admin/api/2024-01/products/14899509789037.json
+[2026-02-26 17:58:59] ✅ Product description updated!
+
+⏸️  PAUSE FOR VIDEO: Refresh browser, show updated
+description
+Press Enter to continue...
+
+[2026-02-26 17:59:25] 📢 Step 3: Publishing product...
+[2026-02-26 17:59:26] ✅ Product published and visible on
+store!
+[2026-02-26 17:59:26]    👉 View live product:
+https://anonymous-9455.myshopify.com/products/full system_test_demo-
+widget-175732
+╭────────────────────────────────────────────────────────╮
+│ SCENARIO 2: Failure Recovery Demonstration             │
+╰────────────────────────────────────────────────────────╯
+[2026-02-26 17:59:26] 📦 Starting workflow with failure
+injection...
+[2026-02-26 17:59:26]    Step 1: Creating product...
+[2026-02-26 17:59:27]    ✅ Product created
+[2026-02-26 17:59:27]       Product ID: 14899512213869
+[2026-02-26 17:59:27]    Step 2: Generating listing...
+[2026-02-26 17:59:28] ❌ FAILURE INJECTED: Timeout at
+generate_listing
+[2026-02-26 17:59:28] 🔄 RECOVERY SYSTEM ACTIVATED
+[2026-02-26 17:59:28]    🔄 Detecting failure...
+[2026-02-26 17:59:28]    ✅ Failure detected
+[2026-02-26 17:59:28]    🔄 Loading checkpoint...
+[2026-02-26 17:59:28]    ✅ Checkpoint found (step 1
+completed)
+[2026-02-26 17:59:28]    🔄 Replaying events...
+[2026-02-26 17:59:29]    ✅ Events replayed (10 events)
+[2026-02-26 17:59:29]    🔄 LLM state reconstruction...
+[2026-02-26 17:59:34]    ✅ LLM inference complete
+(5012ms)
+[2026-02-26 17:59:34] 🔄 State reconstructed successfully!
+[2026-02-26 17:59:34] 🔄 Resuming workflow from step 2...
+[2026-02-26 17:59:49] ✅ Workflow completed!
+[2026-02-26 17:59:49]    MTTR-A: 21410ms (21.4 seconds)
+[2026-02-26 17:59:49]    Recovery accuracy: 100% (full
+state restored)
+[2026-02-26 17:59:49]    👉 View recovered product:
+https://anonymous-9455.myshopify.com/admin/products/148995122
+13869
+
+⏸️  PAUSE FOR VIDEO: Switch to browser, show product was
+created despite failure
+Press Enter to continue...
+
+╭────────────────────────────────────────────────────────╮
+│ SUMMARY: All Full_System Contributions Demonstrated           │
+╰────────────────────────────────────────────────────────╯
+                Contribution Verification
+┏━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━┓
+┃ Contribution     ┃ Status           ┃ Evidence         ┃
+┡━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━┩
+│ Multi-Agent      │ [OK]             │ Shopify Agent -> │
+│ Coordination     │ Demonstrated     │ Product created  │
+│ Failure Recovery │ [OK]             │ MTTR-A: 21410ms  │
+│                  │ Demonstrated     │                  │
+│ Hybrid           │ [OK]             │ Checkpoint +     │
+│ Reconstruction   │ Demonstrated     │ Events + LLM     │
+│ LLM Integration  │ [OK]             │ Provider:        │
+│                  │ Demonstrated     │ moonshot         │
+│ Semantic         │ [OK] Available   │ Term conflict    │
+│ Negotiation      │                  │ resolution ready │
+│ L* Automata      │ [OK] Available   │ Behavior         │
+│                  │                  │ prediction ready │
+└──────────────────┴──────────────────┴──────────────────┘
+
+[2026-02-26 18:00:12] Products created: 2
+[2026-02-26 18:00:12] Success rate: 100%
+[2026-02-26 18:00:12] Recovery rate: 100%
+──────────────────────────────────────────────────────────
+────────────
+[2026-02-26 18:00:12] 💡 Tip: Run with --cleanup to remove
+demo products
+[2026-02-26 18:00:12] 💡 Or search for 'full system_TEST_' in
+Shopify admin
+──────────────────────────────────────────────────────────
+────────────
+[2026-02-26 18:00:12] ✅ Demo completed!
+
+PS E:\Driver\Full_System> sqlite3 data/agent_system.db "SELECT event_id, agent_id, thread_id, event_type, step_name, timestamp FROM agent_events ORDER BY timestamp DESC LIMIT 150;"
+
+925|product-agent-3|thread-3|step_complete|confirm_upload|2026-02-26 08:37:10.196343
+924|product-agent-3|thread-3|step_start|confirm_upload|2026-02-26 08:37:10.191720
+923|product-agent-2|thread-2|step_complete|validate_product_data|2026-02-26 08:37:10.187541
+922|product-agent-2|thread-2|step_start|validate_product_data|2026-02-26 08:37:10.183519
+921|product-agent-1|thread-1|step_complete|validate_product_data|2026-02-26 08:37:10.178572
+920|product-agent-1|thread-1|step_start|validate_product_data|2026-02-26 08:37:10.159674
+919|product-agent-1|ee8fe80a-44d6-4446-92a1-f09adbf24ccd|step_complete|confirm_upload|2026-02-26 08:25:27.199817
+918|product-agent-1|ee8fe80a-44d6-4446-92a1-f09adbf24ccd|step_start|confirm_upload|2026-02-26 08:25:27.195658
+917|product-agent-1|ee8fe80a-44d6-4446-92a1-f09adbf24ccd|step_complete|generate_listing|2026-02-26 08:25:27.184867
+916|product-agent-1|ee8fe80a-44d6-4446-92a1-f09adbf24ccd|step_start|generate_listing|2026-02-26 08:25:09.067831
+915|product-agent-1|ee8fe80a-44d6-4446-92a1-f09adbf24ccd|step_complete|validate_product_data|2026-02-26 08:25:09.059720
+914|product-agent-1|ee8fe80a-44d6-4446-92a1-f09adbf24ccd|step_start|validate_product_data|2026-02-26 08:25:09.036647
+913|product-agent-1|9e55d8c8-a539-4f45-b9ed-1e259ca1a206|step_complete|confirm_upload|2026-02-26 07:15:01.772055
+912|product-agent-1|9e55d8c8-a539-4f45-b9ed-1e259ca1a206|step_start|confirm_upload|2026-02-26 07:15:01.766805
+911|product-agent-1|9e55d8c8-a539-4f45-b9ed-1e259ca1a206|step_complete|generate_listing|2026-02-26 07:15:01.761226
+909|product-agent-1|9e55d8c8-a539-4f45-b9ed-1e259ca1a206|step_complete|validate_product_data|2026-02-26 07:14:45.815926
+910|product-agent-1|9e55d8c8-a539-4f45-b9ed-1e259ca1a206|step_start|generate_listing|2026-02-26 07:14:45.815926
+908|product-agent-1|9e55d8c8-a539-4f45-b9ed-1e259ca1a206|step_start|validate_product_data|2026-02-26 07:14:45.809914
+907|product-agent-1|1224117d-90ad-4a13-a196-f34b4781ba29|step_complete|confirm_upload|2026-02-26 06:58:49.484962
+906|product-agent-1|1224117d-90ad-4a13-a196-f34b4781ba29|step_start|confirm_upload|2026-02-26 06:58:49.479653
+905|product-agent-1|1224117d-90ad-4a13-a196-f34b4781ba29|step_complete|generate_listing|2026-02-26 06:58:49.461784
+904|product-agent-1|1224117d-90ad-4a13-a196-f34b4781ba29|step_start|generate_listing|2026-02-26 06:58:19.290709
+903|product-agent-1|1224117d-90ad-4a13-a196-f34b4781ba29|step_complete|validate_product_data|2026-02-26 06:58:19.288670
+902|product-agent-1|1224117d-90ad-4a13-a196-f34b4781ba29|step_start|validate_product_data|2026-02-26 06:58:19.278724
+901|product-agent-1|88859bda-d1c4-4975-9dc5-c8c078a5c118|error|generate_listing|2026-02-26 06:54:23.203997
+900|product-agent-1|88859bda-d1c4-4975-9dc5-c8c078a5c118|step_start|generate_listing|2026-02-26 06:54:22.937075
+899|product-agent-1|88859bda-d1c4-4975-9dc5-c8c078a5c118|step_complete|validate_product_data|2026-02-26 06:54:22.934260
+898|product-agent-1|88859bda-d1c4-4975-9dc5-c8c078a5c118|step_start|validate_product_data|2026-02-26 06:54:22.924139
+897|product-agent-1|b1627730-30cc-43ab-9bbb-c5d5ed9de0fb|error|generate_listing|2026-02-25 12:34:55.909565
+896|product-agent-1|b1627730-30cc-43ab-9bbb-c5d5ed9de0fb|step_start|generate_listing|2026-02-25 12:34:55.622352
+895|product-agent-1|b1627730-30cc-43ab-9bbb-c5d5ed9de0fb|step_complete|validate_product_data|2026-02-25 12:34:55.618345
+894|product-agent-1|b1627730-30cc-43ab-9bbb-c5d5ed9de0fb|step_start|validate_product_data|2026-02-25 12:34:55.595295

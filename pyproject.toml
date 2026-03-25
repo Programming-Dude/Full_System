@@ -1,0 +1,52 @@
+[tool.poetry]
+name = "full_system"
+version = "0.1.0"
+description = "Hybrid State Reconstruction for Recovering Non-Deterministic Agen"
+authors = ["Anonymous <anonymous@example.com>"]
+readme = "README.md"
+packages = [{include = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+langgraph = "^0.2.0"
+langchain = "^0.3.0"
+langchain-openai = "^0.2.0"
+pydantic = "^2.5"
+pydantic-settings = "^2.1"
+sqlalchemy = "^2.0"
+python-dotenv = "^1.0"
+aiosqlite = "^0.20"
+langgraph-checkpoint-sqlite = "*"
+aiokafka = "^0.10"  # Async Kafka client for peer context retrieval
+sentence-transformers = "^5.2.0"
+numpy = "^2.3.5"
+aalpy = "^1.5.3"
+pyyaml = "^6.0.3"
+pandas = "^2.3.3"
+matplotlib = "^3.10.8"
+seaborn = "^0.13.2"
+scipy = "^1.16.3"
+jupyter = "^1.1.1"
+httpx = "^0.28"  # Async HTTP client for Shopify API
+typst = "^0.14.4"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4"
+pytest-asyncio = "^0.23"
+ipykernel = "^6.27"
+
+[tool.poetry.group.demo.dependencies]
+rich = "^13.0.0"
+colorama = "^0.4.6"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = "test_*.py"
+python_classes = "Test*"
+python_functions = "test_*"
+asyncio_mode = "auto"
+
